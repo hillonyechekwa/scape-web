@@ -1,0 +1,296 @@
+{
+  "curriculum_source": "NERDC (Nigerian Educational Research and Development Council)",
+  "curriculum_notes": [
+    "JSS = Junior Secondary School (3 years)",
+    "SS = Senior Secondary School (3 years)",
+    "Some subjects are compulsory for all tracks in SS",
+    "Students choose specialized tracks in Senior Secondary"
+  ],
+  "grade_levels": {
+    "junior_secondary": {
+      "description": "Core subjects for all students (JSS1-JSS3)",
+      "subjects": [
+        {
+          "subject": "English Studies",
+          "code": "ENG",
+          "compulsory": true,
+          "components": [
+            "Grammar",
+            "Comprehension",
+            "Composition",
+            "Literature",
+            "Oral"
+          ]
+        },
+        {
+          "subject": "Mathematics",
+          "code": "MATH",
+          "compulsory": true
+        },
+        {
+          "subject": "Basic Science and Technology",
+          "code": "BST",
+          "compulsory": true,
+          "components": [
+            "Basic Science",
+            "Basic Technology",
+            "Physical and Health Education (PHE)",
+            "Information Technology (ICT)"
+          ]
+        },
+        {
+          "subject": "Religion and National Values",
+          "code": "RNV",
+          "compulsory": true,
+          "components": [
+            "Christian Religious Studies (CRS) OR Islamic Studies (IRS)",
+            "Social Studies",
+            "Civic Education",
+            "Security Education"
+          ]
+        },
+        {
+          "subject": "Cultural and Creative Arts",
+          "code": "CCA",
+          "compulsory": true,
+          "components": ["Visual Arts", "Music", "Drama", "Dance"]
+        },
+        {
+          "subject": "Pre-Vocational Studies",
+          "code": "PVS",
+          "compulsory": true,
+          "components": ["Home Economics", "Agriculture"]
+        },
+        {
+          "subject": "French",
+          "code": "FRE",
+          "compulsory": true,
+          "starts_from": "JSS1"
+        },
+        {
+          "subject": "Nigerian Language",
+          "code": "NIL",
+          "compulsory": true,
+          "examples": [
+            "Hausa",
+            "Igbo",
+            "Yoruba",
+            "Edo",
+            "Efik",
+            "Ibibio",
+            "etc."
+          ]
+        },
+        {
+          "subject": "Arabic Language",
+          "code": "ARB",
+          "compulsory": false,
+          "notes": "Optional, mainly in schools with Islamic affiliation"
+        }
+      ]
+    },
+    "senior_secondary": {
+      "description": "Track-based system with core compulsory subjects (SS1-SS3)",
+      "core_subjects": {
+        "description": "Compulsory for ALL students regardless of track",
+        "subjects": [
+          {
+            "subject": "English Language",
+            "code": "ENG",
+            "exam": "WAEC/NECO"
+          },
+          {
+            "subject": "Mathematics (General)",
+            "code": "MATH",
+            "exam": "WAEC/NECO"
+          },
+          {
+            "subject": "Civic Education",
+            "code": "CIVIC",
+            "exam": "WAEC/NECO"
+          },
+          {
+            "subject": "Trade/Entrepreneurship Subject",
+            "code": "TRD",
+            "examples": [
+              "Computer Studies",
+              "Marketing",
+              "Catering Craft",
+              "Animal Husbandry",
+              "Data Processing"
+            ],
+            "notes": "One subject chosen from available options"
+          }
+        ]
+      },
+      "tracks": [
+        {
+          "track_name": "Science",
+          "track_code": "SCI",
+          "description": "For students pursuing STEM fields",
+          "core_science_subjects": [
+            {
+              "subject": "Physics",
+              "code": "PHY",
+              "exam": "WAEC/NECO"
+            },
+            {
+              "subject": "Chemistry",
+              "code": "CHEM",
+              "exam": "WAEC/NECO"
+            },
+            {
+              "subject": "Biology",
+              "code": "BIO",
+              "exam": "WAEC/NECO"
+            }
+          ],
+          "additional_science_electives": [
+            {
+              "subject": "Further Mathematics",
+              "code": "FUR-MATH",
+              "exam": "WAEC/NECO"
+            },
+            {
+              "subject": "Agricultural Science",
+              "code": "AGRIC",
+              "exam": "WAEC/NECO"
+            },
+            {
+              "subject": "Geography",
+              "code": "GEOG",
+              "exam": "WAEC/NECO"
+            },
+            {
+              "subject": "Technical Drawing",
+              "code": "TECH-DRAW",
+              "exam": "WAEC/NECO"
+            }
+          ]
+        },
+        {
+          "track_name": "Humanities",
+          "track_code": "HUM",
+          "description": "For students pursuing arts, languages, and social sciences",
+          "core_humanities_subjects": [
+            {
+              "subject": "Literature in English",
+              "code": "LIT-ENG",
+              "exam": "WAEC/NECO"
+            },
+            {
+              "subject": "Government",
+              "code": "GOVT",
+              "exam": "WAEC/NECO"
+            },
+            {
+              "subject": "Economics",
+              "code": "ECONS",
+              "exam": "WAEC/NECO"
+            }
+          ],
+          "additional_humanities_electives": [
+            {
+              "subject": "History",
+              "code": "HIST",
+              "exam": "WAEC/NECO"
+            },
+            {
+              "subject": "Christian Religious Studies",
+              "code": "CRS",
+              "exam": "WAEC/NECO"
+            },
+            {
+              "subject": "Islamic Studies",
+              "code": "IRS",
+              "exam": "WAEC/NECO"
+            },
+            {
+              "subject": "French",
+              "code": "FRENCH",
+              "exam": "WAEC/NECO"
+            },
+            {
+              "subject": "Nigerian Language",
+              "code": "NIL",
+              "exam": "WAEC/NECO"
+            },
+            {
+              "subject": "Arabic",
+              "code": "ARABIC",
+              "exam": "WAEC/NECO"
+            },
+            {
+              "subject": "Music",
+              "code": "MUSIC",
+              "exam": "WAEC/NECO"
+            }
+          ]
+        },
+        {
+          "track_name": "Business/Technology",
+          "track_code": "BUS/TECH",
+          "description": "For students pursuing commerce, business, and technical fields",
+          "core_business_subjects": [
+            {
+              "subject": "Financial Accounting",
+              "code": "ACCNT",
+              "exam": "WAEC/NECO"
+            },
+            {
+              "subject": "Commerce",
+              "code": "COMM",
+              "exam": "WAEC/NECO"
+            }
+          ],
+          "additional_business_electives": [
+            {
+              "subject": "Office Practice",
+              "code": "OFF-PRAC",
+              "exam": "WAEC/NECO"
+            },
+            {
+              "subject": "Store Management",
+              "code": "STORE-MGT",
+              "exam": "WAEC/NECO"
+            },
+            {
+              "subject": "Food and Nutrition",
+              "code": "FOOD-NUT",
+              "exam": "WAEC/NECO"
+            },
+            {
+              "subject": "Clothing and Textiles",
+              "code": "CLOTH-TEX",
+              "exam": "WAEC/NECO"
+            },
+            {
+              "subject": "Home Management",
+              "code": "HOME-MGT",
+              "exam": "WAEC/NECO"
+            },
+            {
+              "subject": "Technical Drawing",
+              "code": "TECH-DRAW",
+              "exam": "WAEC/NECO"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Students typically choose 7-9 subjects total for WAEC/NECO exams",
+        "Must include the 4 core subjects plus 3-5 track subjects",
+        "Schools may offer different elective combinations based on resources"
+      ]
+    }
+  },
+  "additional_information": {
+    "examination_bodies": ["WAEC", "NECO"],
+    "recent_additions": [
+      "Security Education",
+      "Entrepreneurship/Trade Subjects",
+      "ICT integration"
+    ],
+    "curriculum_version": "NERDC Revised 9-Year Basic Education Curriculum & Senior Secondary Curriculum"
+  }
+}

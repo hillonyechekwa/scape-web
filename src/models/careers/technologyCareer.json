@@ -1,0 +1,620 @@
+{
+  "children": [
+    {
+      "_id": "spec_001",
+      "name": "Front-End Engineer",
+      "alias": "STEM.Technology.Front_End_Engineer",
+      "group": "Software Development & Engineering",
+      "level": "specialization",
+      "description": "Building user interfaces and client-side logic using HTML, CSS, and JavaScript"
+    },
+    {
+      "_id": "spec_002",
+      "name": "Back-End Engineer",
+      "alias": "STEM.Technology.Back_End_Engineer",
+      "group": "Software Development & Engineering",
+      "level": "specialization",
+      "description": "Managing server-side logic, databases, and application programming interfaces (APIs)"
+    },
+    {
+      "_id": "spec_003",
+      "name": "Full-Stack Developer",
+      "alias": "STEM.Technology.Full_Stack_Developer",
+      "group": "Software Development & Engineering",
+      "level": "specialization",
+      "description": "Working across both the front-end and back-end of software projects"
+    },
+    {
+      "_id": "spec_004",
+      "name": "Mobile App Developer",
+      "alias": "STEM.Technology.Mobile_App_Developer",
+      "group": "Software Development & Engineering",
+      "level": "specialization",
+      "description": "Specializing in applications for platforms like iOS (Swift/UIKit) and Android (Kotlin/Java)"
+    },
+    {
+      "_id": "spec_005",
+      "name": "Embedded Systems Engineer",
+      "alias": "STEM.Technology.Embedded_Systems_Engineer",
+      "group": "Software Development & Engineering",
+      "level": "specialization",
+      "description": "Developing software for microcontrollers and hardware-specific systems (IoT, robotics)"
+    },
+    {
+      "_id": "spec_006",
+      "name": "Game Developer",
+      "alias": "STEM.Technology.Game_Developer",
+      "group": "Software Development & Engineering",
+      "level": "specialization",
+      "description": "Creating interactive software for gaming consoles, PC, and mobile platforms"
+    },
+    {
+      "_id": "spec_007",
+      "name": "Software Architect",
+      "alias": "STEM.Technology.Software_Architect",
+      "group": "Software Development & Engineering",
+      "level": "specialization",
+      "description": "Designing high-level structures and standards for complex software systems"
+    },
+    {
+      "_id": "spec_008",
+      "name": "API Engineer",
+      "alias": "STEM.Technology.API_Engineer",
+      "group": "Software Development & Engineering",
+      "level": "specialization",
+      "description": "Specialized in designing and maintaining robust interfaces between different software services"
+    },
+    {
+      "_id": "spec_009",
+      "name": ".NET Developer",
+      "alias": "STEM.Technology.NET_Developer",
+      "group": "Software Development & Engineering",
+      "level": "specialization",
+      "description": "Specializing in enterprise applications using the Microsoft .NET framework"
+    },
+    {
+      "_id": "spec_010",
+      "name": "Java Developer",
+      "alias": "STEM.Technology.Java_Developer",
+      "group": "Software Development & Engineering",
+      "level": "specialization",
+      "description": "Building secure, large-scale applications using Java for enterprise and cloud systems"
+    },
+    {
+      "_id": "spec_011",
+      "name": "AI/ML Engineer",
+      "alias": "STEM.Technology.AI_ML_Engineer",
+      "group": "Artificial Intelligence (AI) & Machine Learning",
+      "level": "specialization",
+      "description": "Building, training, and deploying predictive models and machine learning pipelines"
+    },
+    {
+      "_id": "spec_012",
+      "name": "NLP Researcher",
+      "alias": "STEM.Technology.NLP_Researcher",
+      "group": "Artificial Intelligence (AI) & Machine Learning",
+      "level": "specialization",
+      "description": "Specializing in Natural Language Processing for speech recognition and text analysis"
+    },
+    {
+      "_id": "spec_013",
+      "name": "Computer Vision Engineer",
+      "alias": "STEM.Technology.Computer_Vision_Engineer",
+      "group": "Artificial Intelligence (AI) & Machine Learning",
+      "level": "specialization",
+      "description": "Developing algorithms that allow computers to interpret and process visual data"
+    },
+    {
+      "_id": "spec_014",
+      "name": "MLOps Engineer",
+      "alias": "STEM.Technology.MLOps_Engineer",
+      "group": "Artificial Intelligence (AI) & Machine Learning",
+      "level": "specialization",
+      "description": "Focusing on the operationalization and automation of machine learning model deployment"
+    },
+    {
+      "_id": "spec_015",
+      "name": "AI Ethics Specialist",
+      "alias": "STEM.Technology.AI_Ethics_Specialist",
+      "group": "Artificial Intelligence (AI) & Machine Learning",
+      "level": "specialization",
+      "description": "Assessing the societal impact and fairness of AI algorithms and data usage"
+    },
+    {
+      "_id": "spec_016",
+      "name": "Prompt Engineer",
+      "alias": "STEM.Technology.Prompt_Engineer",
+      "group": "Artificial Intelligence (AI) & Machine Learning",
+      "level": "specialization",
+      "description": "Specialized in optimizing inputs to large language models for maximum performance"
+    },
+    {
+      "_id": "spec_017",
+      "name": "AI Product Manager",
+      "alias": "STEM.Technology.AI_Product_Manager",
+      "group": "Artificial Intelligence (AI) & Machine Learning",
+      "level": "specialization",
+      "description": "Translating AI capabilities into scalable, user-centric products"
+    },
+    {
+      "_id": "spec_018",
+      "name": "AI Compliance Officer",
+      "alias": "STEM.Technology.AI_Compliance_Officer",
+      "group": "Artificial Intelligence (AI) & Machine Learning",
+      "level": "specialization",
+      "description": "Ensuring AI systems adhere to legal standards and internal ethical policies"
+    },
+    {
+      "_id": "spec_019",
+      "name": "Chief AI Officer",
+      "alias": "STEM.Technology.Chief_AI_Officer",
+      "group": "Artificial Intelligence (AI) & Machine Learning",
+      "level": "specialization",
+      "description": "Executive leadership role overseeing an organization's entire artificial intelligence strategy"
+    },
+    {
+      "_id": "spec_020",
+      "name": "Data Scientist",
+      "alias": "STEM.Technology.Data_Scientist",
+      "group": "Data Science & Analytics",
+      "level": "specialization",
+      "description": "Using statistical modeling and ML to uncover deep insights and drive strategy"
+    },
+    {
+      "_id": "spec_021",
+      "name": "Data Engineer",
+      "alias": "STEM.Technology.Data_Engineer",
+      "group": "Data Science & Analytics",
+      "level": "specialization",
+      "description": "Building the infrastructure and pipelines that feed clean data into analytics systems"
+    },
+    {
+      "_id": "spec_022",
+      "name": "Data Analyst",
+      "alias": "STEM.Technology.Data_Analyst",
+      "group": "Data Science & Analytics",
+      "level": "specialization",
+      "description": "Interpreting data to support day-to-day operational decisions through visualization and reporting"
+    },
+    {
+      "_id": "spec_023",
+      "name": "Database Administrator (DBA)",
+      "alias": "STEM.Technology.Database_Administrator",
+      "group": "Data Science & Analytics",
+      "level": "specialization",
+      "description": "Ensuring the security, integrity, and performance of database systems"
+    },
+    {
+      "_id": "spec_024",
+      "name": "Data Governance Manager",
+      "alias": "STEM.Technology.Data_Governance_Manager",
+      "group": "Data Science & Analytics",
+      "level": "specialization",
+      "description": "Developing frameworks to meet regulatory and compliance standards for data usage"
+    },
+    {
+      "_id": "spec_025",
+      "name": "Quantitative Analyst (Quants)",
+      "alias": "STEM.Technology.Quantitative_Analyst",
+      "group": "Data Science & Analytics",
+      "level": "specialization",
+      "description": "Applying mathematical models to financial and risk management datasets"
+    },
+    {
+      "_id": "spec_026",
+      "name": "Business Intelligence (BI) Analyst",
+      "alias": "STEM.Technology.Business_Intelligence_Analyst",
+      "group": "Data Science & Analytics",
+      "level": "specialization",
+      "description": "Utilizing data sources to analyze and report on business trends and patterns"
+    },
+    {
+      "_id": "spec_027",
+      "name": "Data Architect",
+      "alias": "STEM.Technology.Data_Architect",
+      "group": "Data Science & Analytics",
+      "level": "specialization",
+      "description": "Designing the blueprints for data management systems and databases"
+    },
+    {
+      "_id": "spec_028",
+      "name": "Information Security Analyst",
+      "alias": "STEM.Technology.Information_Security_Analyst",
+      "group": "Cybersecurity & Risk Management",
+      "level": "specialization",
+      "description": "Monitoring networks for vulnerabilities and responding to security breaches"
+    },
+    {
+      "_id": "spec_029",
+      "name": "Security Architect",
+      "alias": "STEM.Technology.Security_Architect",
+      "group": "Cybersecurity & Risk Management",
+      "level": "specialization",
+      "description": "Designing the overall security blueprints and defensive layers of an organization"
+    },
+    {
+      "_id": "spec_030",
+      "name": "Penetration Tester (Ethical Hacker)",
+      "alias": "STEM.Technology.Penetration_Tester",
+      "group": "Cybersecurity & Risk Management",
+      "level": "specialization",
+      "description": "Proactively testing systems by attempting to exploit vulnerabilities"
+    },
+    {
+      "_id": "spec_031",
+      "name": "Identity & Access Management (IAM) Specialist",
+      "alias": "STEM.Technology.IAM_Specialist",
+      "group": "Cybersecurity & Risk Management",
+      "level": "specialization",
+      "description": "Managing user permissions and zero-trust authentication frameworks"
+    },
+    {
+      "_id": "spec_032",
+      "name": "Incident Manager",
+      "alias": "STEM.Technology.Incident_Manager",
+      "group": "Cybersecurity & Risk Management",
+      "level": "specialization",
+      "description": "Coordinating responses to active security threats and data breaches"
+    },
+    {
+      "_id": "spec_033",
+      "name": "Cryptographer",
+      "alias": "STEM.Technology.Cryptographer",
+      "group": "Cybersecurity & Risk Management",
+      "level": "specialization",
+      "description": "Developing algorithms to secure sensitive information and protect data integrity"
+    },
+    {
+      "_id": "spec_034",
+      "name": "Chief Information Security Officer (CISO)",
+      "alias": "STEM.Technology.Chief_Information_Security_Officer",
+      "group": "Cybersecurity & Risk Management",
+      "level": "specialization",
+      "description": "Executive leader responsible for the entire organizational security strategy"
+    },
+    {
+      "_id": "spec_035",
+      "name": "Security Engineer",
+      "alias": "STEM.Technology.Security_Engineer",
+      "group": "Cybersecurity & Risk Management",
+      "level": "specialization",
+      "description": "Implementing secure network solutions and defending against cyber threats"
+    },
+    {
+      "_id": "spec_036",
+      "name": "Cloud Architect",
+      "alias": "STEM.Technology.Cloud_Architect",
+      "group": "Cloud, DevOps & Infrastructure",
+      "level": "specialization",
+      "description": "Designing end-to-end multi-cloud and hybrid platform standards (AWS, Azure, GCP)"
+    },
+    {
+      "_id": "spec_037",
+      "name": "DevOps Engineer",
+      "alias": "STEM.Technology.DevOps_Engineer",
+      "group": "Cloud, DevOps & Infrastructure",
+      "level": "specialization",
+      "description": "Bridging the gap between development and operations through CI/CD automation"
+    },
+    {
+      "_id": "spec_038",
+      "name": "Site Reliability Engineer (SRE)",
+      "alias": "STEM.Technology.Site_Reliability_Engineer",
+      "group": "Cloud, DevOps & Infrastructure",
+      "level": "specialization",
+      "description": "Ensuring high availability and reliability of services through software engineering principles"
+    },
+    {
+      "_id": "spec_039",
+      "name": "Platform Engineer",
+      "alias": "STEM.Technology.Platform_Engineer",
+      "group": "Cloud, DevOps & Infrastructure",
+      "level": "specialization",
+      "description": "Building internal tools and systems that allow other developers to work more efficiently"
+    },
+    {
+      "_id": "spec_040",
+      "name": "Network Engineer",
+      "alias": "STEM.Technology.Network_Engineer",
+      "group": "Cloud, DevOps & Infrastructure",
+      "level": "specialization",
+      "description": "Designing and maintaining complex data communication networks and topologies"
+    },
+    {
+      "_id": "spec_041",
+      "name": "Systems Administrator",
+      "alias": "STEM.Technology.Systems_Administrator",
+      "group": "Cloud, DevOps & Infrastructure",
+      "level": "specialization",
+      "description": "Managing daily server operations, user accounts, and system updates"
+    },
+    {
+      "_id": "spec_042",
+      "name": "Cloud Engineer",
+      "alias": "STEM.Technology.Cloud_Engineer",
+      "group": "Cloud, DevOps & Infrastructure",
+      "level": "specialization",
+      "description": "Managing scalable cloud infrastructures and handling cloud storage and security"
+    },
+    {
+      "_id": "spec_043",
+      "name": "Semiconductor Engineer",
+      "alias": "STEM.Technology.Semiconductor_Engineer",
+      "group": "Hardware, Semiconductors & Electronics",
+      "level": "specialization",
+      "description": "Designing, fabricating, and testing semiconductor devices and microchips"
+    },
+    {
+      "_id": "spec_044",
+      "name": "Process Engineer",
+      "alias": "STEM.Technology.Process_Engineer",
+      "group": "Hardware, Semiconductors & Electronics",
+      "level": "specialization",
+      "description": "Developing and optimizing manufacturing processes for semiconductor devices"
+    },
+    {
+      "_id": "spec_045",
+      "name": "ASIC Design Engineer",
+      "alias": "STEM.Technology.ASIC_Design_Engineer",
+      "group": "Hardware, Semiconductors & Electronics",
+      "level": "specialization",
+      "description": "Specializing in Application-Specific Integrated Circuits for specific uses"
+    },
+    {
+      "_id": "spec_046",
+      "name": "FPGA Engineer",
+      "alias": "STEM.Technology.FPGA_Engineer",
+      "group": "Hardware, Semiconductors & Electronics",
+      "level": "specialization",
+      "description": "Programming Field-Programmable Gate Arrays for specialized hardware tasks"
+    },
+    {
+      "_id": "spec_047",
+      "name": "Hardware Test Engineer",
+      "alias": "STEM.Technology.Hardware_Test_Engineer",
+      "group": "Hardware, Semiconductors & Electronics",
+      "level": "specialization",
+      "description": "Developing methodologies to gauge functionality and performance of devices"
+    },
+    {
+      "_id": "spec_048",
+      "name": "Cleanroom Operator",
+      "alias": "STEM.Technology.Cleanroom_Operator",
+      "group": "Hardware, Semiconductors & Electronics",
+      "level": "specialization",
+      "description": "Managing the sterile environment necessary for chip manufacturing"
+    },
+    {
+      "_id": "spec_049",
+      "name": "Wafer Inspector",
+      "alias": "STEM.Technology.Wafer_Inspector",
+      "group": "Hardware, Semiconductors & Electronics",
+      "level": "specialization",
+      "description": "Examining semiconductor wafers for defects to ensure industry standards"
+    },
+    {
+      "_id": "spec_050",
+      "name": "Equipment Technician",
+      "alias": "STEM.Technology.Equipment_Technician",
+      "group": "Hardware, Semiconductors & Electronics",
+      "level": "specialization",
+      "description": "Maintaining and calibrating complex manufacturing machinery"
+    },
+    {
+      "_id": "spec_051",
+      "name": "Materials Engineer",
+      "alias": "STEM.Technology.Materials_Engineer",
+      "group": "Hardware, Semiconductors & Electronics",
+      "level": "specialization",
+      "description": "Selecting and characterizing materials used in fabrication (e.g., silicon)"
+    },
+    {
+      "_id": "spec_052",
+      "name": "AR/VR Developer",
+      "alias": "STEM.Technology.AR_VR_Developer",
+      "group": "Specialized & Immersive Technologies",
+      "level": "specialization",
+      "description": "Creating immersive environments for Augmented and Virtual Reality applications"
+    },
+    {
+      "_id": "spec_053",
+      "name": "Robotics Engineer",
+      "alias": "STEM.Technology.Robotics_Engineer",
+      "group": "Specialized & Immersive Technologies",
+      "level": "specialization",
+      "description": "Designing and programming autonomous machines and robotic systems"
+    },
+    {
+      "_id": "spec_054",
+      "name": "Blockchain Engineer",
+      "alias": "STEM.Technology.Blockchain_Engineer",
+      "group": "Specialized & Immersive Technologies",
+      "level": "specialization",
+      "description": "Developing decentralized applications and ledger-based security systems"
+    },
+    {
+      "_id": "spec_055",
+      "name": "IoT Solutions Architect",
+      "alias": "STEM.Technology.IoT_Solutions_Architect",
+      "group": "Specialized & Immersive Technologies",
+      "level": "specialization",
+      "description": "Integrating sensors, software, and hardware into connected ecosystems"
+    },
+    {
+      "_id": "spec_056",
+      "name": "3D Graphics Developer",
+      "alias": "STEM.Technology.3D_Graphics_Developer",
+      "group": "Specialized & Immersive Technologies",
+      "level": "specialization",
+      "description": "Coding the visual effects and spatial models for video games and simulators"
+    },
+    {
+      "_id": "spec_057",
+      "name": "Drone Operator / UAV Pilot",
+      "alias": "STEM.Technology.Drone_Operator_UAV_Pilot",
+      "group": "Specialized & Immersive Technologies",
+      "level": "specialization",
+      "description": "Piloting unmanned aerial vehicles for data collection, mapping, and media"
+    },
+    {
+      "_id": "spec_058",
+      "name": "Quantum Mathematician / Researcher",
+      "alias": "STEM.Technology.Quantum_Mathematician_Researcher",
+      "group": "Specialized & Immersive Technologies",
+      "level": "specialization",
+      "description": "Developing algorithms for quantum computing theory"
+    },
+    {
+      "_id": "spec_059",
+      "name": "Product Manager (Tech)",
+      "alias": "STEM.Technology.Product_Manager_Tech",
+      "group": "Product, Design & Tech Management",
+      "level": "specialization",
+      "description": "Defining product vision and prioritizing features based on user feedback and data"
+    },
+    {
+      "_id": "spec_060",
+      "name": "UX/UI Designer",
+      "alias": "STEM.Technology.UX_UI_Designer",
+      "group": "Product, Design & Tech Management",
+      "level": "specialization",
+      "description": "Researching and designing user experiences and visual interfaces for digital products"
+    },
+    {
+      "_id": "spec_061",
+      "name": "Scrum Master / Agile Coach",
+      "alias": "STEM.Technology.Scrum_Master_Agile_Coach",
+      "group": "Product, Design & Tech Management",
+      "level": "specialization",
+      "description": "Facilitating development teams using Agile methodologies to improve delivery speed"
+    },
+    {
+      "_id": "spec_062",
+      "name": "Technical Program Manager (TPM)",
+      "alias": "STEM.Technology.Technical_Program_Manager",
+      "group": "Product, Design & Tech Management",
+      "level": "specialization",
+      "description": "Overseeing complex, cross-functional technical initiatives and timelines"
+    },
+    {
+      "_id": "spec_063",
+      "name": "Engineering Manager",
+      "alias": "STEM.Technology.Engineering_Manager",
+      "group": "Product, Design & Tech Management",
+      "level": "specialization",
+      "description": "Leading and mentoring technical teams to ensure project success and professional growth"
+    },
+    {
+      "_id": "spec_064",
+      "name": "Technical Writer",
+      "alias": "STEM.Technology.Technical_Writer",
+      "group": "Product, Design & Tech Management",
+      "level": "specialization",
+      "description": "Creating documentation, manuals, and guides for complex software and hardware systems"
+    },
+    {
+      "_id": "spec_065",
+      "name": "Accessibility Specialist",
+      "alias": "STEM.Technology.Accessibility_Specialist",
+      "group": "Product, Design & Tech Management",
+      "level": "specialization",
+      "description": "Ensuring digital products are usable by individuals with disabilities through technical standards"
+    },
+    {
+      "_id": "spec_066",
+      "name": "Information Architect",
+      "alias": "STEM.Technology.Information_Architect",
+      "group": "Product, Design & Tech Management",
+      "level": "specialization",
+      "description": "Organizing content and flow to meet product strategy and user needs"
+    },
+    {
+      "_id": "spec_067",
+      "name": "Sales Engineer / Solutions Engineer",
+      "alias": "STEM.Technology.Sales_Engineer_Solutions_Engineer",
+      "group": "Business, Sales & Strategy in Tech",
+      "level": "specialization",
+      "description": "Combining technical knowledge with sales skills to demonstrate complex products"
+    },
+    {
+      "_id": "spec_068",
+      "name": "Developer Advocate (DevRel)",
+      "alias": "STEM.Technology.Developer_Advocate",
+      "group": "Business, Sales & Strategy in Tech",
+      "level": "specialization",
+      "description": "Engaging with external developer communities to drive adoption of a platform"
+    },
+    {
+      "_id": "spec_069",
+      "name": "Technical Account Manager",
+      "alias": "STEM.Technology.Technical_Account_Manager",
+      "group": "Business, Sales & Strategy in Tech",
+      "level": "specialization",
+      "description": "Managing relationships with high-value technical clients and ensuring success"
+    },
+    {
+      "_id": "spec_070",
+      "name": "Digital Strategist",
+      "alias": "STEM.Technology.Digital_Strategist",
+      "group": "Business, Sales & Strategy in Tech",
+      "level": "specialization",
+      "description": "Working at the intersection of content, marketing, and digital platforms"
+    },
+    {
+      "_id": "spec_071",
+      "name": "Growth Hacker",
+      "alias": "STEM.Technology.Growth_Hacker",
+      "group": "Business, Sales & Strategy in Tech",
+      "level": "specialization",
+      "description": "Utilizing data-driven experiments to identify efficient ways to grow a user base"
+    },
+    {
+      "_id": "spec_072",
+      "name": "SEO Specialist",
+      "alias": "STEM.Technology.SEO_Specialist",
+      "group": "Business, Sales & Strategy in Tech",
+      "level": "specialization",
+      "description": "Optimizing technical web structures and content for search engine visibility"
+    },
+    {
+      "_id": "spec_073",
+      "name": "Tech Recruiter",
+      "alias": "STEM.Technology.Tech_Recruiter",
+      "group": "Business, Sales & Strategy in Tech",
+      "level": "specialization",
+      "description": "Specializing in sourcing and hiring technical talent for engineering teams"
+    },
+    {
+      "_id": "spec_074",
+      "name": "AI Policy Analyst",
+      "alias": "STEM.Technology.AI_Policy_Analyst",
+      "group": "Technology Policy, Ethics & Law",
+      "level": "specialization",
+      "description": "Crafting policies that govern AI development to align with societal values"
+    },
+    {
+      "_id": "spec_075",
+      "name": "Tech Ethics Consultant",
+      "alias": "STEM.Technology.Tech_Ethics_Consultant",
+      "group": "Technology Policy, Ethics & Law",
+      "level": "specialization",
+      "description": "Advising organizations on the ethical development and implementation of systems"
+    },
+    {
+      "_id": "spec_076",
+      "name": "Data Privacy Officer",
+      "alias": "STEM.Technology.Data_Privacy_Officer",
+      "group": "Technology Policy, Ethics & Law",
+      "level": "specialization",
+      "description": "Ensuring an organization complies with data protection laws (GDPR, CCPA)"
+    },
+    {
+      "_id": "spec_077",
+      "name": "Research Integrity Specialist",
+      "alias": "STEM.Technology.Research_Integrity_Specialist",
+      "group": "Technology Policy, Ethics & Law",
+      "level": "specialization",
+      "description": "Ensuring publications and technical research adhere to ethical standards"
+    }
+  ]
+}

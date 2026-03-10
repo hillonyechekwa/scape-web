@@ -1,0 +1,980 @@
+{
+  "children": [
+    // Pure Mathematics Groups
+    {
+      "_id": "spec_001",
+      "name": "Mathematics (General/Pure Mathematics)",
+      "alias": "STEM.Mathematics.General_Pure_Mathematics",
+      "group": "Pure Mathematics",
+      "level": "specialization",
+      "description": "Focused on abstract mathematical theory, proof, and foundational structures."
+    },
+    {
+      "_id": "spec_002",
+      "name": "Abstract Algebra",
+      "alias": "STEM.Mathematics.Abstract_Algebra",
+      "group": "Pure Mathematics",
+      "level": "specialization",
+      "description": "Study of algebraic structures like groups, rings, and fields."
+    },
+    {
+      "_id": "spec_003",
+      "name": "Real Analysis",
+      "alias": "STEM.Mathematics.Real_Analysis",
+      "group": "Pure Mathematics",
+      "level": "specialization",
+      "description": "Rigorous study of real numbers, sequences, limits, and continuity."
+    },
+    {
+      "_id": "spec_004",
+      "name": "Complex Analysis",
+      "alias": "STEM.Mathematics.Complex_Analysis",
+      "group": "Pure Mathematics",
+      "level": "specialization",
+      "description": "Study of functions of complex numbers and their properties."
+    },
+    {
+      "_id": "spec_005",
+      "name": "Topology",
+      "alias": "STEM.Mathematics.Topology",
+      "group": "Pure Mathematics",
+      "level": "specialization",
+      "description": "Study of geometric properties preserved under continuous transformations."
+    },
+    {
+      "_id": "spec_006",
+      "name": "Differential Geometry",
+      "alias": "STEM.Mathematics.Differential_Geometry",
+      "group": "Pure Mathematics",
+      "level": "specialization",
+      "description": "Study of curves, surfaces, and manifolds using calculus."
+    },
+    {
+      "_id": "spec_007",
+      "name": "Algebraic Geometry",
+      "alias": "STEM.Mathematics.Algebraic_Geometry",
+      "group": "Pure Mathematics",
+      "level": "specialization",
+      "description": "Intersection of algebra and geometry studying zeros of polynomials."
+    },
+    {
+      "_id": "spec_008",
+      "name": "Number Theory",
+      "alias": "STEM.Mathematics.Number_Theory",
+      "group": "Pure Mathematics",
+      "level": "specialization",
+      "description": "Study of integers, primes, and Diophantine equations."
+    },
+    {
+      "_id": "spec_009",
+      "name": "Logic & Foundations of Mathematics",
+      "alias": "STEM.Mathematics.Logic_Foundations",
+      "group": "Pure Mathematics",
+      "level": "specialization",
+      "description": "Mathematical logic, set theory, and proof theory."
+    },
+    {
+      "_id": "spec_010",
+      "name": "Discrete Mathematics",
+      "alias": "STEM.Mathematics.Discrete_Mathematics",
+      "group": "Pure Mathematics",
+      "level": "specialization",
+      "description": "Study of countable, non-continuous mathematical structures."
+    },
+    {
+      "_id": "spec_011",
+      "name": "Combinatorics",
+      "alias": "STEM.Mathematics.Combinatorics",
+      "group": "Pure Mathematics",
+      "level": "specialization",
+      "description": "Counting, arrangement, and structure of discrete objects."
+    },
+    {
+      "_id": "spec_012",
+      "name": "Graph Theory",
+      "alias": "STEM.Mathematics.Graph_Theory",
+      "group": "Pure Mathematics",
+      "level": "specialization",
+      "description": "Study of networks, vertices, edges, and their properties."
+    },
+    {
+      "_id": "spec_013",
+      "name": "Category Theory",
+      "alias": "STEM.Mathematics.Category_Theory",
+      "group": "Pure Mathematics",
+      "level": "specialization",
+      "description": "Abstract study of mathematical structures and relationships between them."
+    },
+    {
+      "_id": "spec_014",
+      "name": "Measure Theory",
+      "alias": "STEM.Mathematics.Measure_Theory",
+      "group": "Pure Mathematics",
+      "level": "specialization",
+      "description": "Rigorous foundation for integration and probability theory."
+    },
+    // Applied Mathematics Groups
+    {
+      "_id": "spec_015",
+      "name": "Applied Mathematics (General)",
+      "alias": "STEM.Mathematics.Applied_Mathematics",
+      "group": "Applied Mathematics",
+      "level": "specialization",
+      "description": "Application of mathematical methods to solve real-world problems across sciences and engineering."
+    },
+    {
+      "_id": "spec_016",
+      "name": "Mathematical Physics",
+      "alias": "STEM.Mathematics.Mathematical_Physics",
+      "group": "Applied Mathematics",
+      "level": "specialization",
+      "description": "Mathematics applied to physical phenomena and theories."
+    },
+    {
+      "_id": "spec_017",
+      "name": "Mathematical Biology / Biomathematics",
+      "alias": "STEM.Mathematics.Mathematical_Biology",
+      "group": "Applied Mathematics",
+      "level": "specialization",
+      "description": "Modeling biological systems and populations."
+    },
+    {
+      "_id": "spec_018",
+      "name": "Mathematical Chemistry",
+      "alias": "STEM.Mathematics.Mathematical_Chemistry",
+      "group": "Applied Mathematics",
+      "level": "specialization",
+      "description": "Application of mathematics to chemical structures and reactions."
+    },
+    {
+      "_id": "spec_019",
+      "name": "Mathematical Finance / Financial Mathematics",
+      "alias": "STEM.Mathematics.Mathematical_Finance",
+      "group": "Applied Mathematics",
+      "level": "specialization",
+      "description": "Modeling markets, derivatives, and risk."
+    },
+    {
+      "_id": "spec_020",
+      "name": "Actuarial Mathematics / Actuarial Science",
+      "alias": "STEM.Mathematics.Actuarial_Mathematics",
+      "group": "Applied Mathematics",
+      "level": "specialization",
+      "description": "Risk assessment for insurance and pensions."
+    },
+    {
+      "_id": "spec_021",
+      "name": "Operations Research",
+      "alias": "STEM.Mathematics.Operations_Research",
+      "group": "Applied Mathematics",
+      "level": "specialization",
+      "description": "Optimization, scheduling, and decision-making mathematics."
+    },
+    {
+      "_id": "spec_022",
+      "name": "Mathematical Modeling",
+      "alias": "STEM.Mathematics.Mathematical_Modeling",
+      "group": "Applied Mathematics",
+      "level": "specialization",
+      "description": "Creating mathematical representations of real-world systems."
+    },
+    {
+      "_id": "spec_023",
+      "name": "Numerical Analysis / Computational Mathematics",
+      "alias": "STEM.Mathematics.Numerical_Analysis",
+      "group": "Applied Mathematics",
+      "level": "specialization",
+      "description": "Algorithms for approximating mathematical solutions."
+    },
+    {
+      "_id": "spec_024",
+      "name": "Dynamical Systems",
+      "alias": "STEM.Mathematics.Dynamical_Systems",
+      "group": "Applied Mathematics",
+      "level": "specialization",
+      "description": "Study of systems that evolve over time (chaos theory, bifurcations)."
+    },
+    {
+      "_id": "spec_025",
+      "name": "Fluid Dynamics (Mathematical)",
+      "alias": "STEM.Mathematics.Fluid_Dynamics",
+      "group": "Applied Mathematics",
+      "level": "specialization",
+      "description": "Mathematical study of fluid flow and turbulence."
+    },
+    {
+      "_id": "spec_026",
+      "name": "Mathematical Ecology",
+      "alias": "STEM.Mathematics.Mathematical_Ecology",
+      "group": "Applied Mathematics",
+      "level": "specialization",
+      "description": "Modeling ecosystems, species interactions, and populations."
+    },
+    {
+      "_id": "spec_027",
+      "name": "Quantitative Finance",
+      "alias": "STEM.Mathematics.Quantitative_Finance",
+      "group": "Applied Mathematics",
+      "level": "specialization",
+      "description": "Advanced mathematics for trading, portfolio management, and derivatives."
+    },
+    {
+      "_id": "spec_028",
+      "name": "Optimization Theory",
+      "alias": "STEM.Mathematics.Optimization_Theory",
+      "group": "Applied Mathematics",
+      "level": "specialization",
+      "description": "Mathematical methods for finding best solutions under constraints."
+    },
+    {
+      "_id": "spec_029",
+      "name": "Control Theory",
+      "alias": "STEM.Mathematics.Control_Theory",
+      "group": "Applied Mathematics",
+      "level": "specialization",
+      "description": "Mathematics of controlling dynamical systems."
+    },
+    {
+      "_id": "spec_030",
+      "name": "Game Theory",
+      "alias": "STEM.Mathematics.Game_Theory",
+      "group": "Applied Mathematics",
+      "level": "specialization",
+      "description": "Mathematical study of strategic decision-making and competition."
+    },
+    {
+      "_id": "spec_031",
+      "name": "Network Science / Network Mathematics",
+      "alias": "STEM.Mathematics.Network_Science",
+      "group": "Applied Mathematics",
+      "level": "specialization",
+      "description": "Study of complex networks (social, biological, technological)."
+    },
+    {
+      "_id": "spec_032",
+      "name": "Mathematical Economics",
+      "alias": "STEM.Mathematics.Mathematical_Economics",
+      "group": "Applied Mathematics",
+      "level": "specialization",
+      "description": "Application of mathematics to economic theory and econometrics."
+    },
+    // Statistics and Probability Groups
+    {
+      "_id": "spec_033",
+      "name": "Statistics (General)",
+      "alias": "STEM.Mathematics.Statistics_General",
+      "group": "Statistics and Probability",
+      "level": "specialization",
+      "description": "Study of data collection, analysis, uncertainty, and inference."
+    },
+    {
+      "_id": "spec_034",
+      "name": "Mathematical Statistics",
+      "alias": "STEM.Mathematics.Mathematical_Statistics",
+      "group": "Statistics and Probability",
+      "level": "specialization",
+      "description": "Theoretical foundations of statistical methods and inference."
+    },
+    {
+      "_id": "spec_035",
+      "name": "Applied Statistics",
+      "alias": "STEM.Mathematics.Applied_Statistics",
+      "group": "Statistics and Probability",
+      "level": "specialization",
+      "description": "Practical application of statistical methods to real data."
+    },
+    {
+      "_id": "spec_036",
+      "name": "Probability Theory",
+      "alias": "STEM.Mathematics.Probability_Theory",
+      "group": "Statistics and Probability",
+      "level": "specialization",
+      "description": "Rigorous study of random events and stochastic processes."
+    },
+    {
+      "_id": "spec_037",
+      "name": "Biostatistics / Biometry",
+      "alias": "STEM.Mathematics.Biostatistics",
+      "group": "Statistics and Probability",
+      "level": "specialization",
+      "description": "Statistics applied to biological, medical, and health sciences."
+    },
+    {
+      "_id": "spec_038",
+      "name": "Econometrics",
+      "alias": "STEM.Mathematics.Econometrics",
+      "group": "Statistics and Probability",
+      "level": "specialization",
+      "description": "Statistical methods for economic data and forecasting."
+    },
+    {
+      "_id": "spec_039",
+      "name": "Data Science",
+      "alias": "STEM.Mathematics.Data_Science",
+      "group": "Statistics and Probability",
+      "level": "specialization",
+      "description": "Hybrid degree integrating statistics, computing, and domain knowledge."
+    },
+    {
+      "_id": "spec_040",
+      "name": "Statistical Computing",
+      "alias": "STEM.Mathematics.Statistical_Computing",
+      "group": "Statistics and Probability",
+      "level": "specialization",
+      "description": "Computational methods and software for statistical analysis."
+    },
+    {
+      "_id": "spec_041",
+      "name": "Survey Methodology",
+      "alias": "STEM.Mathematics.Survey_Methodology",
+      "group": "Statistics and Probability",
+      "level": "specialization",
+      "description": "Design and analysis of sample surveys and polling."
+    },
+    {
+      "_id": "spec_042",
+      "name": "Stochastic Processes",
+      "alias": "STEM.Mathematics.Stochastic_Processes",
+      "group": "Statistics and Probability",
+      "level": "specialization",
+      "description": "Study of random processes evolving over time."
+    },
+    {
+      "_id": "spec_043",
+      "name": "Time Series Analysis",
+      "alias": "STEM.Mathematics.Time_Series_Analysis",
+      "group": "Statistics and Probability",
+      "level": "specialization",
+      "description": "Statistical methods for data points indexed in time order."
+    },
+    {
+      "_id": "spec_044",
+      "name": "Spatial Statistics / Geostatistics",
+      "alias": "STEM.Mathematics.Spatial_Statistics",
+      "group": "Statistics and Probability",
+      "level": "specialization",
+      "description": "Analysis of spatially referenced data."
+    },
+    {
+      "_id": "spec_045",
+      "name": "Bayesian Statistics",
+      "alias": "STEM.Mathematics.Bayesian_Statistics",
+      "group": "Statistics and Probability",
+      "level": "specialization",
+      "description": "Statistical inference using Bayesian probability methods."
+    },
+    {
+      "_id": "spec_046",
+      "name": "Experimental Design",
+      "alias": "STEM.Mathematics.Experimental_Design",
+      "group": "Statistics and Probability",
+      "level": "specialization",
+      "description": "Mathematics of designing efficient experiments."
+    },
+    {
+      "_id": "spec_047",
+      "name": "Multivariate Statistics",
+      "alias": "STEM.Mathematics.Multivariate_Statistics",
+      "group": "Statistics and Probability",
+      "level": "specialization",
+      "description": "Analysis of data with multiple variables simultaneously."
+    },
+    {
+      "_id": "spec_048",
+      "name": "Statistical Genetics",
+      "alias": "STEM.Mathematics.Statistical_Genetics",
+      "group": "Statistics and Probability",
+      "level": "specialization",
+      "description": "Application of statistics to genetic and genomic data."
+    },
+    {
+      "_id": "spec_049",
+      "name": "Environmental Statistics",
+      "alias": "STEM.Mathematics.Environmental_Statistics",
+      "group": "Statistics and Probability",
+      "level": "specialization",
+      "description": "Statistical methods for environmental and climate data."
+    },
+    {
+      "_id": "spec_050",
+      "name": "Quality Control & Reliability",
+      "alias": "STEM.Mathematics.Quality_Control",
+      "group": "Statistics and Probability",
+      "level": "specialization",
+      "description": "Statistical methods for manufacturing and reliability engineering."
+    },
+    // Computational and Data-Oriented Mathematics Groups
+    {
+      "_id": "spec_051",
+      "name": "Computational Mathematics",
+      "alias": "STEM.Mathematics.Computational_Mathematics",
+      "group": "Computational and Data-Oriented Mathematics",
+      "level": "specialization",
+      "description": "Development and analysis of numerical algorithms."
+    },
+    {
+      "_id": "spec_052",
+      "name": "Mathematical Computing / Scientific Computing",
+      "alias": "STEM.Mathematics.Mathematical_Computing",
+      "group": "Computational and Data-Oriented Mathematics",
+      "level": "specialization",
+      "description": "Using computers to solve mathematical problems."
+    },
+    {
+      "_id": "spec_053",
+      "name": "Data Science & Analytics (Mathematics-focused)",
+      "alias": "STEM.Mathematics.Data_Science_Analytics",
+      "group": "Computational and Data-Oriented Mathematics",
+      "level": "specialization",
+      "description": "Statistical and mathematical foundations of data analysis."
+    },
+    {
+      "_id": "spec_054",
+      "name": "Mathematics & Computer Science",
+      "alias": "STEM.Mathematics.Mathematics_Computer_Science",
+      "group": "Computational and Data-Oriented Mathematics",
+      "level": "specialization",
+      "description": "Joint degree integrating both disciplines."
+    },
+    {
+      "_id": "spec_055",
+      "name": "Cryptography & Coding Theory",
+      "alias": "STEM.Mathematics.Cryptography_Coding_Theory",
+      "group": "Computational and Data-Oriented Mathematics",
+      "level": "specialization",
+      "description": "Mathematical foundations of secure communication."
+    },
+    {
+      "_id": "spec_056",
+      "name": "Algorithmic Mathematics",
+      "alias": "STEM.Mathematics.Algorithmic_Mathematics",
+      "group": "Computational and Data-Oriented Mathematics",
+      "level": "specialization",
+      "description": "Study of algorithms from a mathematical perspective."
+    },
+    {
+      "_id": "spec_057",
+      "name": "Computational Topology",
+      "alias": "STEM.Mathematics.Computational_Topology",
+      "group": "Computational and Data-Oriented Mathematics",
+      "level": "specialization",
+      "description": "Using computers to study topological structures."
+    },
+    {
+      "_id": "spec_058",
+      "name": "Computational Geometry",
+      "alias": "STEM.Mathematics.Computational_Geometry",
+      "group": "Computational and Data-Oriented Mathematics",
+      "level": "specialization",
+      "description": "Algorithms for geometric problems and shapes."
+    },
+    {
+      "_id": "spec_059",
+      "name": "Computer Algebra",
+      "alias": "STEM.Mathematics.Computer_Algebra",
+      "group": "Computational and Data-Oriented Mathematics",
+      "level": "specialization",
+      "description": "Symbolic computation and algebraic manipulation systems."
+    },
+    {
+      "_id": "spec_060",
+      "name": "Mathematical Informatics",
+      "alias": "STEM.Mathematics.Mathematical_Informatics",
+      "group": "Computational and Data-Oriented Mathematics",
+      "level": "specialization",
+      "description": "Integration of mathematics with information systems."
+    },
+    {
+      "_id": "spec_061",
+      "name": "Quantitative Analysis",
+      "alias": "STEM.Mathematics.Quantitative_Analysis",
+      "group": "Computational and Data-Oriented Mathematics",
+      "level": "specialization",
+      "description": "Mathematical and computational methods for business analytics."
+    },
+    {
+      "_id": "spec_062",
+      "name": "Machine Learning Mathematics",
+      "alias": "STEM.Mathematics.Machine_Learning_Mathematics",
+      "group": "Computational and Data-Oriented Mathematics",
+      "level": "specialization",
+      "description": "Mathematical foundations of learning algorithms (emerging)."
+    },
+    {
+      "_id": "spec_063",
+      "name": "Artificial Intelligence Mathematics",
+      "alias": "STEM.Mathematics.Artificial_Intelligence_Mathematics",
+      "group": "Computational and Data-Oriented Mathematics",
+      "level": "specialization",
+      "description": "Mathematical theory underlying AI systems (emerging)."
+    },
+    // Mathematics Education and Pedagogy Groups
+    {
+      "_id": "spec_064",
+      "name": "Mathematics Education",
+      "alias": "STEM.Mathematics.Mathematics_Education",
+      "group": "Mathematics Education and Pedagogy",
+      "level": "specialization",
+      "description": "Preparation for teaching mathematics (primary through secondary)."
+    },
+    {
+      "_id": "spec_065",
+      "name": "Secondary Mathematics Education",
+      "alias": "STEM.Mathematics.Secondary_Mathematics_Education",
+      "group": "Mathematics Education and Pedagogy",
+      "level": "specialization",
+      "description": "Specific focus on teaching high school mathematics."
+    },
+    {
+      "_id": "spec_066",
+      "name": "Elementary Mathematics Education",
+      "alias": "STEM.Mathematics.Elementary_Mathematics_Education",
+      "group": "Mathematics Education and Pedagogy",
+      "level": "specialization",
+      "description": "Focus on teaching elementary/primary mathematics."
+    },
+    {
+      "_id": "spec_067",
+      "name": "Mathematics Pedagogy",
+      "alias": "STEM.Mathematics.Mathematics_Pedagogy",
+      "group": "Mathematics Education and Pedagogy",
+      "level": "specialization",
+      "description": "Study of effective mathematics teaching methods."
+    },
+    {
+      "_id": "spec_068",
+      "name": "Mathematics with Qualified Teacher Status (QTS)",
+      "alias": "STEM.Mathematics.Mathematics_QTS",
+      "group": "Mathematics Education and Pedagogy",
+      "level": "specialization",
+      "description": "Combines mathematics degree with teaching qualification."
+    },
+    // Interdisciplinary and Hybrid Mathematics Degrees Groups
+    {
+      "_id": "spec_069",
+      "name": "Mathematics & Philosophy",
+      "alias": "STEM.Mathematics.Mathematics_Philosophy",
+      "group": "Interdisciplinary and Hybrid Mathematics Degrees",
+      "level": "specialization",
+      "description": "Study of logic, foundations, and philosophy of mathematics."
+    },
+    {
+      "_id": "spec_070",
+      "name": "Mathematics & Economics",
+      "alias": "STEM.Mathematics.Mathematics_Economics",
+      "group": "Interdisciplinary and Hybrid Mathematics Degrees",
+      "level": "specialization",
+      "description": "Joint degree combining mathematical rigor with economic theory."
+    },
+    {
+      "_id": "spec_071",
+      "name": "Mathematics & Physics",
+      "alias": "STEM.Mathematics.Mathematics_Physics",
+      "group": "Interdisciplinary and Hybrid Mathematics Degrees",
+      "level": "specialization",
+      "description": "Joint degree in theoretical physics and advanced mathematics."
+    },
+    {
+      "_id": "spec_072",
+      "name": "Mathematics & Statistics",
+      "alias": "STEM.Mathematics.Mathematics_Statistics",
+      "group": "Interdisciplinary and Hybrid Mathematics Degrees",
+      "level": "specialization",
+      "description": "Balanced study of both pure mathematics and statistical methods."
+    },
+    {
+      "_id": "spec_073",
+      "name": "Engineering Mathematics",
+      "alias": "STEM.Mathematics.Engineering_Mathematics",
+      "group": "Interdisciplinary and Hybrid Mathematics Degrees",
+      "level": "specialization",
+      "description": "Mathematics tailored for engineering applications."
+    },
+    {
+      "_id": "spec_074",
+      "name": "Business Mathematics",
+      "alias": "STEM.Mathematics.Business_Mathematics",
+      "group": "Interdisciplinary and Hybrid Mathematics Degrees",
+      "level": "specialization",
+      "description": "Mathematics applied to business, accounting, and management."
+    },
+    {
+      "_id": "spec_075",
+      "name": "Mathematics & Music",
+      "alias": "STEM.Mathematics.Mathematics_Music",
+      "group": "Interdisciplinary and Hybrid Mathematics Degrees",
+      "level": "specialization",
+      "description": "Study of mathematical structures in music theory and acoustics."
+    },
+    {
+      "_id": "spec_076",
+      "name": "Mathematics & Linguistics",
+      "alias": "STEM.Mathematics.Mathematics_Linguistics",
+      "group": "Interdisciplinary and Hybrid Mathematics Degrees",
+      "level": "specialization",
+      "description": "Mathematical approaches to language structure and computation."
+    },
+    {
+      "_id": "spec_077",
+      "name": "Mathematics & Psychology",
+      "alias": "STEM.Mathematics.Mathematics_Psychology",
+      "group": "Interdisciplinary and Hybrid Mathematics Degrees",
+      "level": "specialization",
+      "description": "Mathematical modeling of cognitive and behavioral processes."
+    },
+    {
+      "_id": "spec_078",
+      "name": "Mathematics & Neuroscience",
+      "alias": "STEM.Mathematics.Mathematics_Neuroscience",
+      "group": "Interdisciplinary and Hybrid Mathematics Degrees",
+      "level": "specialization",
+      "description": "Mathematical models of brain function and neural networks."
+    },
+    {
+      "_id": "spec_079",
+      "name": "Mathematical Sciences",
+      "alias": "STEM.Mathematics.Mathematical_Sciences",
+      "group": "Interdisciplinary and Hybrid Mathematics Degrees",
+      "level": "specialization",
+      "description": "Broad interdisciplinary degree covering multiple mathematical areas."
+    },
+    {
+      "_id": "spec_080",
+      "name": "Liberal Arts Mathematics",
+      "alias": "STEM.Mathematics.Liberal_Arts_Mathematics",
+      "group": "Interdisciplinary and Hybrid Mathematics Degrees",
+      "level": "specialization",
+      "description": "Mathematics as part of broad liberal arts education."
+    },
+    {
+      "_id": "spec_081",
+      "name": "Mathematics & Law",
+      "alias": "STEM.Mathematics.Mathematics_Law",
+      "group": "Interdisciplinary and Hybrid Mathematics Degrees",
+      "level": "specialization",
+      "description": "Mathematical reasoning applied to legal analysis (Emerging)."
+    },
+    {
+      "_id": "spec_082",
+      "name": "Mathematics & Art",
+      "alias": "STEM.Mathematics.Mathematics_Art",
+      "group": "Interdisciplinary and Hybrid Mathematics Degrees",
+      "level": "specialization",
+      "description": "Study of mathematical patterns, symmetry, and artistic applications."
+    },
+    {
+      "_id": "spec_083",
+      "name": "Mathematics & Cryptology",
+      "alias": "STEM.Mathematics.Mathematics_Cryptology",
+      "group": "Interdisciplinary and Hybrid Mathematics Degrees",
+      "level": "specialization",
+      "description": "Focus on cryptographic systems and information security."
+    },
+    // Specialized, Regional, and Emerging Fields Groups
+    {
+      "_id": "spec_084",
+      "name": "Vedic Mathematics",
+      "alias": "STEM.Mathematics.Vedic_Mathematics",
+      "group": "Specialized, Regional, and Emerging Fields",
+      "level": "specialization",
+      "description": "Ancient Indian mathematical techniques and philosophy."
+    },
+    {
+      "_id": "spec_085",
+      "name": "Islamic Mathematics / Arabic Mathematics",
+      "alias": "STEM.Mathematics.Islamic_Arabic_Mathematics",
+      "group": "Specialized, Regional, and Emerging Fields",
+      "level": "specialization",
+      "description": "Historical mathematical traditions from the Middle East."
+    },
+    {
+      "_id": "spec_086",
+      "name": "History of Mathematics",
+      "alias": "STEM.Mathematics.History_of_Mathematics",
+      "group": "Specialized, Regional, and Emerging Fields",
+      "level": "specialization",
+      "description": "Historical development and evolution of mathematical thought."
+    },
+    {
+      "_id": "spec_087",
+      "name": "Recreational Mathematics",
+      "alias": "STEM.Mathematics.Recreational_Mathematics",
+      "group": "Specialized, Regional, and Emerging Fields",
+      "level": "specialization",
+      "description": "Study of mathematical puzzles, games, and curiosities."
+    },
+    {
+      "_id": "spec_088",
+      "name": "Mathematical Journalism",
+      "alias": "STEM.Mathematics.Mathematical_Journalism",
+      "group": "Specialized, Regional, and Emerging Fields",
+      "level": "specialization",
+      "description": "Communicating mathematics to general audiences (Rare)."
+    },
+    {
+      "_id": "spec_089",
+      "name": "Climate Mathematics",
+      "alias": "STEM.Mathematics.Climate_Mathematics",
+      "group": "Specialized, Regional, and Emerging Fields",
+      "level": "specialization",
+      "description": "Mathematical modeling of climate systems and change (emerging)."
+    },
+    {
+      "_id": "spec_090",
+      "name": "Quantum Mathematics",
+      "alias": "STEM.Mathematics.Quantum_Mathematics",
+      "group": "Specialized, Regional, and Emerging Fields",
+      "level": "specialization",
+      "description": "Mathematics for quantum computing and quantum theory (emerging)."
+    },
+    {
+      "_id": "spec_091",
+      "name": "Topological Data Analysis",
+      "alias": "STEM.Mathematics.Topological_Data_Analysis",
+      "group": "Specialized, Regional, and Emerging Fields",
+      "level": "specialization",
+      "description": "Using topology to analyze complex datasets (emerging)."
+    },
+    {
+      "_id": "spec_092",
+      "name": "Mathematical Oncology",
+      "alias": "STEM.Mathematics.Mathematical_Oncology",
+      "group": "Specialized, Regional, and Emerging Fields",
+      "level": "specialization",
+      "description": "Mathematical models of cancer growth and treatment (emerging)."
+    },
+    {
+      "_id": "spec_093",
+      "name": "Mathematical Epidemiology",
+      "alias": "STEM.Mathematics.Mathematical_Epidemiology",
+      "group": "Specialized, Regional, and Emerging Fields",
+      "level": "specialization",
+      "description": "Modeling disease spread and public health interventions."
+    },
+    {
+      "_id": "spec_094",
+      "name": "Algebraic Statistics",
+      "alias": "STEM.Mathematics.Algebraic_Statistics",
+      "group": "Specialized, Regional, and Emerging Fields",
+      "level": "specialization",
+      "description": "Using algebraic geometry in statistical models (emerging)."
+    },
+    {
+      "_id": "spec_095",
+      "name": "Tropical Geometry",
+      "alias": "STEM.Mathematics.Tropical_Geometry",
+      "group": "Specialized, Regional, and Emerging Fields",
+      "level": "specialization",
+      "description": "Piecewise-linear version of algebraic geometry (emerging specialization)."
+    },
+    {
+      "_id": "spec_096",
+      "name": "Mathematical Neuroscience",
+      "alias": "STEM.Mathematics.Mathematical_Neuroscience",
+      "group": "Specialized, Regional, and Emerging Fields",
+      "level": "specialization",
+      "description": "Modeling neural systems, brain networks, and cognition."
+    },
+    {
+      "_id": "spec_097",
+      "name": "Mathematics for Sustainability",
+      "alias": "STEM.Mathematics.Mathematics_for_Sustainability",
+      "group": "Specialized, Regional, and Emerging Fields",
+      "level": "specialization",
+      "description": "Mathematical approaches to environmental challenges (emerging)."
+    },
+    {
+      "_id": "spec_098",
+      "name": "Mathematical Virology",
+      "alias": "STEM.Mathematics.Mathematical_Virology",
+      "group": "Specialized, Regional, and Emerging Fields",
+      "level": "specialization",
+      "description": "Modeling viral dynamics and evolution (emerging)."
+    },
+    {
+      "_id": "spec_099",
+      "name": "Industrial Mathematics",
+      "alias": "STEM.Mathematics.Industrial_Mathematics",
+      "group": "Specialized, Regional, and Emerging Fields",
+      "level": "specialization",
+      "description": "Mathematics directly applied to industrial problems and processes."
+    },
+    {
+      "_id": "spec_100",
+      "name": "Financial Engineering Mathematics",
+      "alias": "STEM.Mathematics.Financial_Engineering_Mathematics",
+      "group": "Specialized, Regional, and Emerging Fields",
+      "level": "specialization",
+      "description": "Quantitative methods for finance (some undergraduate programs)."
+    },
+    {
+      "_id": "spec_101",
+      "name": "Sports Analytics Mathematics",
+      "alias": "STEM.Mathematics.Sports_Analytics_Mathematics",
+      "group": "Specialized, Regional, and Emerging Fields",
+      "level": "specialization",
+      "description": "Mathematical and statistical analysis in sports (emerging)."
+    },
+    {
+      "_id": "spec_102",
+      "name": "Mathematics & Genomics",
+      "alias": "STEM.Mathematics.Mathematics_Genomics",
+      "group": "Specialized, Regional, and Emerging Fields",
+      "level": "specialization",
+      "description": "Mathematical approaches to genome analysis and bioinformatics."
+    },
+    {
+      "_id": "spec_103",
+      "name": "Mathematics of Climate & Weather",
+      "alias": "STEM.Mathematics.Mathematics_of_Climate_Weather",
+      "group": "Specialized, Regional, and Emerging Fields",
+      "level": "specialization",
+      "description": "Specialized degree focusing on atmospheric modeling."
+    },
+    {
+      "_id": "spec_104",
+      "name": "Mathematical Immunology",
+      "alias": "STEM.Mathematics.Mathematical_Immunology",
+      "group": "Specialized, Regional, and Emerging Fields",
+      "level": "specialization",
+      "description": "Modeling immune system responses (emerging)."
+    },
+    {
+      "_id": "spec_105",
+      "name": "Knot Theory",
+      "alias": "STEM.Mathematics.Knot_Theory",
+      "group": "Specialized, Regional, and Emerging Fields",
+      "level": "specialization",
+      "description": "Study of mathematical knots and their invariants."
+    },
+    {
+      "_id": "spec_106",
+      "name": "Fractal Geometry",
+      "alias": "STEM.Mathematics.Fractal_Geometry",
+      "group": "Specialized, Regional, and Emerging Fields",
+      "level": "specialization",
+      "description": "Study of self-similar patterns and non-integer dimensions."
+    },
+    {
+      "_id": "spec_107",
+      "name": "Harmonic Analysis",
+      "alias": "STEM.Mathematics.Harmonic_Analysis",
+      "group": "Specialized, Regional, and Emerging Fields",
+      "level": "specialization",
+      "description": "Study of representing functions as superpositions of basic waves."
+    },
+    {
+      "_id": "spec_108",
+      "name": "Functional Analysis",
+      "alias": "STEM.Mathematics.Functional_Analysis",
+      "group": "Specialized, Regional, and Emerging Fields",
+      "level": "specialization",
+      "description": "Study of infinite-dimensional vector spaces and operators."
+    },
+    {
+      "_id": "spec_109",
+      "name": "Differential Equations (as major)",
+      "alias": "STEM.Mathematics.Differential_Equations",
+      "group": "Specialized, Regional, and Emerging Fields",
+      "level": "specialization",
+      "description": "Focused study of ODEs and PDEs (some institutions)."
+    },
+    {
+      "_id": "spec_110",
+      "name": "Mathematics of Information",
+      "alias": "STEM.Mathematics.Mathematics_of_Information",
+      "group": "Specialized, Regional, and Emerging Fields",
+      "level": "specialization",
+      "description": "Information theory, coding, and communication (emerging)."
+    },
+    {
+      "_id": "spec_111",
+      "name": "Mathematical Cartography",
+      "alias": "STEM.Mathematics.Mathematical_Cartography",
+      "group": "Specialized, Regional, and Emerging Fields",
+      "level": "specialization",
+      "description": "Mathematics of map projections and geographic representation."
+    },
+    {
+      "_id": "spec_112",
+      "name": "Astrophysics Mathematics",
+      "alias": "STEM.Mathematics.Astrophysics_Mathematics",
+      "group": "Specialized, Regional, and Emerging Fields",
+      "level": "specialization",
+      "description": "Mathematics of orbital mechanics and celestial navigation."
+    },
+    // Professional and Applied Mathematics Programs Groups
+    {
+      "_id": "spec_113",
+      "name": "Actuarial Science with Professional Accreditation",
+      "alias": "STEM.Mathematics.Actuarial_Science_Professional",
+      "group": "Professional and Applied Mathematics Programs",
+      "level": "specialization",
+      "description": "Preparation for actuarial certification exams."
+    },
+    {
+      "_id": "spec_114",
+      "name": "Statistical Consulting",
+      "alias": "STEM.Mathematics.Statistical_Consulting",
+      "group": "Professional and Applied Mathematics Programs",
+      "level": "specialization",
+      "description": "Training in providing statistical expertise to organizations."
+    },
+    {
+      "_id": "spec_115",
+      "name": "Quantitative Risk Management",
+      "alias": "STEM.Mathematics.Quantitative_Risk_Management",
+      "group": "Professional and Applied Mathematics Programs",
+      "level": "specialization",
+      "description": "Mathematics for assessing and managing financial risk."
+    },
+    {
+      "_id": "spec_116",
+      "name": "Applied Data Analytics",
+      "alias": "STEM.Mathematics.Applied_Data_Analytics",
+      "group": "Professional and Applied Mathematics Programs",
+      "level": "specialization",
+      "description": "Career-focused program in data analysis and interpretation."
+    },
+    {
+      "_id": "spec_117",
+      "name": "Quantitative Business Analysis",
+      "alias": "STEM.Mathematics.Quantitative_Business_Analysis",
+      "group": "Professional and Applied Mathematics Programs",
+      "level": "specialization",
+      "description": "Mathematics applied to business intelligence and strategy."
+    },
+    {
+      "_id": "spec_118",
+      "name": "Insurance Mathematics",
+      "alias": "STEM.Mathematics.Insurance_Mathematics",
+      "group": "Professional and Applied Mathematics Programs",
+      "level": "specialization",
+      "description": "Specialized mathematics for insurance industry applications."
+    },
+    {
+      "_id": "spec_119",
+      "name": "Pharmaceutical Statistics",
+      "alias": "STEM.Mathematics.Pharmaceutical_Statistics",
+      "group": "Professional and Applied Mathematics Programs",
+      "level": "specialization",
+      "description": "Statistics specific to drug development and clinical trials."
+    },
+    {
+      "_id": "spec_120",
+      "name": "Survey Statistics",
+      "alias": "STEM.Mathematics.Survey_Statistics",
+      "group": "Professional and Applied Mathematics Programs",
+      "level": "specialization",
+      "description": "Professional preparation for survey design and analysis."
+    },
+    {
+      "_id": "spec_121",
+      "name": "Census & Demographic Mathematics",
+      "alias": "STEM.Mathematics.Census_Demographic_Mathematics",
+      "group": "Professional and Applied Mathematics Programs",
+      "level": "specialization",
+      "description": "Mathematics of population studies and demographics."
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "children": [
+    {
+      "_id": "spec_001",
+      "name": "Painter / Sculptor",
+      "alias": "STEM.Arts_Design.Painter_Sculptor",
+      "group": "Fine Arts & Visual Expression",
+      "level": "specialization",
+      "description": "Creating original physical art using various media like oil, clay, or stone."
+    },
+    {
+      "_id": "spec_002",
+      "name": "Medical / Scientific Illustrator",
+      "alias": "STEM.Arts_Design.Medical_Scientific_Illustrator",
+      "group": "Fine Arts & Visual Expression",
+      "level": "specialization",
+      "description": "Creating highly accurate technical drawings for medical textbooks or research papers."
+    },
+    {
+      "_id": "spec_003",
+      "name": "Concept Artist",
+      "alias": "STEM.Arts_Design.Concept_Artist",
+      "group": "Fine Arts & Visual Expression",
+      "level": "specialization",
+      "description": "Designing the look of characters, environments, and assets for movies and video games."
+    },
+    {
+      "_id": "spec_004",
+      "name": "Muralist",
+      "alias": "STEM.Arts_Design.Muralist",
+      "group": "Fine Arts & Visual Expression",
+      "level": "specialization",
+      "description": "Designing and executing large-scale artworks on permanent structures or public walls."
+    },
+    {
+      "_id": "spec_005",
+      "name": "Art Conservator / Restorer",
+      "alias": "STEM.Arts_Design.Art_Conservator_Restorer",
+      "group": "Fine Arts & Visual Expression",
+      "level": "specialization",
+      "description": "Using chemistry and historical knowledge to preserve and repair aging artworks."
+    },
+    {
+      "_id": "spec_006",
+      "name": "Printmaker",
+      "alias": "STEM.Arts_Design.Printmaker",
+      "group": "Fine Arts & Visual Expression",
+      "level": "specialization",
+      "description": "Creating art through techniques like lithography, etching, or screen-printing."
+    },
+    {
+      "_id": "spec_007",
+      "name": "Taxidermist",
+      "alias": "STEM.Arts_Design.Taxidermist",
+      "group": "Fine Arts & Visual Expression",
+      "level": "specialization",
+      "description": "A niche intersection of biological science and sculpture to preserve animal specimens for display."
+    },
+    {
+      "_id": "spec_008",
+      "name": "Graphic Designer",
+      "alias": "STEM.Arts_Design.Graphic_Designer",
+      "group": "Design & Applied Arts",
+      "level": "specialization",
+      "description": "Creating visual concepts to communicate ideas that inspire or inform consumers."
+    },
+    {
+      "_id": "spec_009",
+      "name": "UX/UI Designer",
+      "alias": "STEM.Arts_Design.UX_UI_Designer",
+      "group": "Design & Applied Arts",
+      "level": "specialization",
+      "description": "Designing the digital interface and user experience for apps and websites."
+    },
+    {
+      "_id": "spec_010",
+      "name": "Industrial / Product Designer",
+      "alias": "STEM.Arts_Design.Industrial_Product_Designer",
+      "group": "Design & Applied Arts",
+      "level": "specialization",
+      "description": "Developing the look and function of manufactured products, from cars to electronics."
+    },
+    {
+      "_id": "spec_011",
+      "name": "Fashion / Costume Designer",
+      "alias": "STEM.Arts_Design.Fashion_Costume_Designer",
+      "group": "Design & Applied Arts",
+      "level": "specialization",
+      "description": "Creating clothing and accessories for retail or theatrical productions."
+    },
+    {
+      "_id": "spec_012",
+      "name": "Augmented Reality (AR) Designer",
+      "alias": "STEM.Arts_Design.Augmented_Reality_Designer",
+      "group": "Design & Applied Arts",
+      "level": "specialization",
+      "description": "Designing interactive digital layers over the physical world for education or entertainment."
+    },
+    {
+      "_id": "spec_013",
+      "name": "Packaging Designer",
+      "alias": "STEM.Arts_Design.Packaging_Designer",
+      "group": "Design & Applied Arts",
+      "level": "specialization",
+      "description": "Developing functional and marketable containers for consumer goods."
+    },
+    {
+      "_id": "spec_014",
+      "name": "Environmental Graphic Designer",
+      "alias": "STEM.Arts_Design.Environmental_Graphic_Designer",
+      "group": "Design & Applied Arts",
+      "level": "specialization",
+      "description": "Designing signage and visual systems for public spaces like hospitals or transit hubs."
+    },
+    {
+      "_id": "spec_015",
+      "name": "Blacksmith / Bladesmith",
+      "alias": "STEM.Arts_Design.Blacksmith_Bladesmith",
+      "group": "Crafts & Heritage Skills",
+      "level": "specialization",
+      "description": "Hand-forging iron and steel into functional or decorative objects."
+    },
+    {
+      "_id": "spec_016",
+      "name": "Luthier / Musical Instrument Maker",
+      "alias": "STEM.Arts_Design.Luthier_Musical_Instrument_Maker",
+      "group": "Crafts & Heritage Skills",
+      "level": "specialization",
+      "description": "Crafting and repairing stringed instruments like violins or guitars."
+    },
+    {
+      "_id": "spec_017",
+      "name": "Ceramic Artist / Studio Potter",
+      "alias": "STEM.Arts_Design.Ceramic_Artist_Studio_Potter",
+      "group": "Crafts & Heritage Skills",
+      "level": "specialization",
+      "description": "Hand-building or wheel-throwing clay for art or utility."
+    },
+    {
+      "_id": "spec_018",
+      "name": "Glassblower",
+      "alias": "STEM.Arts_Design.Glassblower",
+      "group": "Crafts & Heritage Skills",
+      "level": "specialization",
+      "description": "Using extreme heat to shape molten glass into art or scientific equipment."
+    },
+    {
+      "_id": "spec_019",
+      "name": "Bookbinder",
+      "alias": "STEM.Arts_Design.Bookbinder",
+      "group": "Crafts & Heritage Skills",
+      "level": "specialization",
+      "description": "The traditional craft of assembling a book from raw sheets and protective covers."
+    },
+    {
+      "_id": "spec_020",
+      "name": "Stonemason",
+      "alias": "STEM.Arts_Design.Stonemason",
+      "group": "Crafts & Heritage Skills",
+      "level": "specialization",
+      "description": "Cutting and preparing stone for use in building or commemorative sculpture."
+    },
+    {
+      "_id": "spec_021",
+      "name": "Horologist (Clockmaker)",
+      "alias": "STEM.Arts_Design.Horologist_Clockmaker",
+      "group": "Crafts & Heritage Skills",
+      "level": "specialization",
+      "description": "The highly technical craft of designing and repairing mechanical timepieces."
+    },
+    {
+      "_id": "spec_022",
+      "name": "Narrative Designer",
+      "alias": "STEM.Arts_Design.Narrative_Designer",
+      "group": "Literature, Writing & Publishing",
+      "level": "specialization",
+      "description": "Writing the branching storylines and dialogue for video games and virtual worlds."
+    },
+    {
+      "_id": "spec_023",
+      "name": "Literary Agent",
+      "alias": "STEM.Arts_Design.Literary_Agent",
+      "group": "Literature, Writing & Publishing",
+      "level": "specialization",
+      "description": "Representing authors to publishers and negotiating book deals."
+    },
+    {
+      "_id": "spec_024",
+      "name": "Lexicographer",
+      "alias": "STEM.Arts_Design.Lexicographer",
+      "group": "Literature, Writing & Publishing",
+      "level": "specialization",
+      "description": "Researching and writing definitions for dictionaries."
+    },
+    {
+      "_id": "spec_025",
+      "name": "Commissioning Editor",
+      "alias": "STEM.Arts_Design.Commissioning_Editor",
+      "group": "Literature, Writing & Publishing",
+      "level": "specialization",
+      "description": "Identifying new authors and book ideas to bring into a publishing house."
+    },
+    {
+      "_id": "spec_026",
+      "name": "Grant Writer",
+      "alias": "STEM.Arts_Design.Grant_Writer",
+      "group": "Literature, Writing & Publishing",
+      "level": "specialization",
+      "description": "Researching and writing proposals to secure funding for non-profits and arts organizations."
+    },
+    {
+      "_id": "spec_027",
+      "name": "Technical Writer",
+      "alias": "STEM.Arts_Design.Technical_Writer",
+      "group": "Literature, Writing & Publishing",
+      "level": "specialization",
+      "description": "Translating complex technical data into instruction manuals for the general public."
+    },
+    {
+      "_id": "spec_028",
+      "name": "Rights Manager",
+      "alias": "STEM.Arts_Design.Rights_Manager",
+      "group": "Literature, Writing & Publishing",
+      "level": "specialization",
+      "description": "Managing the legal sale of book rights for translation or film adaptation."
+    },
+    {
+      "_id": "spec_029",
+      "name": "Choreographer",
+      "alias": "STEM.Arts_Design.Choreographer",
+      "group": "Dance & Movement Arts",
+      "level": "specialization",
+      "description": "Creating and directing the sequences of steps and movements for a performance."
+    },
+    {
+      "_id": "spec_030",
+      "name": "Dance Movement Therapist",
+      "alias": "STEM.Arts_Design.Dance_Movement_Therapist",
+      "group": "Dance & Movement Arts",
+      "level": "specialization",
+      "description": "Using movement to help clients address emotional, cognitive, or physical challenges."
+    },
+    {
+      "_id": "spec_031",
+      "name": "Movement Notator / Benesh Notator",
+      "alias": "STEM.Arts_Design.Movement_Notator_Benesh_Notator",
+      "group": "Dance & Movement Arts",
+      "level": "specialization",
+      "description": "Using a specialized symbolic language to document dance movements for historical preservation."
+    },
+    {
+      "_id": "spec_032",
+      "name": "Dramaturg (Dance)",
+      "alias": "STEM.Arts_Design.Dramaturg_Dance",
+      "group": "Dance & Movement Arts",
+      "level": "specialization",
+      "description": "Providing historical context and structural guidance during the creation of a dance piece."
+    },
+    {
+      "_id": "spec_033",
+      "name": "Somatic Practitioner",
+      "alias": "STEM.Arts_Design.Somatic_Practitioner",
+      "group": "Dance & Movement Arts",
+      "level": "specialization",
+      "description": "Teaching body-awareness techniques like the Alexander Technique or Feldenkrais to performers."
+    },
+    {
+      "_id": "spec_034",
+      "name": "Intimacy Coordinator",
+      "alias": "STEM.Arts_Design.Intimacy_Coordinator",
+      "group": "Dance & Movement Arts",
+      "level": "specialization",
+      "description": "Ensuring the safety and comfort of performers during scenes involving physical intimacy on stage or screen."
+    },
+    {
+      "_id": "spec_035",
+      "name": "Stage Manager",
+      "alias": "STEM.Arts_Design.Stage_Manager",
+      "group": "Theater & Performing Arts",
+      "level": "specialization",
+      "description": "Coordinating all aspects of a theatrical production, from rehearsals to the final performance."
+    },
+    {
+      "_id": "spec_036",
+      "name": "Lighting / Sound Designer",
+      "alias": "STEM.Arts_Design.Lighting_Sound_Designer",
+      "group": "Theater & Performing Arts",
+      "level": "specialization",
+      "description": "Using technology to create the atmosphere and auditory landscape of a show."
+    },
+    {
+      "_id": "spec_037",
+      "name": "Pyrotechnician",
+      "alias": "STEM.Arts_Design.Pyrotechnician",
+      "group": "Theater & Performing Arts",
+      "level": "specialization",
+      "description": "Managing the safe use of explosives and fire effects in live entertainment."
+    },
+    {
+      "_id": "spec_038",
+      "name": "Foley Artist",
+      "alias": "STEM.Arts_Design.Foley_Artist",
+      "group": "Theater & Performing Arts",
+      "level": "specialization",
+      "description": "Creating and recording everyday sound effects that are added to film and theater in post-production."
+    },
+    {
+      "_id": "spec_039",
+      "name": "Wig & Hair Designer",
+      "alias": "STEM.Arts_Design.Wig_Hair_Designer",
+      "group": "Theater & Performing Arts",
+      "level": "specialization",
+      "description": "Creating specialized headpieces and styling for character transformation."
+    },
+    {
+      "_id": "spec_040",
+      "name": "Scenic Artist / Set Decorator",
+      "alias": "STEM.Arts_Design.Scenic_Artist_Set_Decorator",
+      "group": "Theater & Performing Arts",
+      "level": "specialization",
+      "description": "Painting and furnishing the physical environment of a play or film set."
+    },
+    {
+      "_id": "spec_041",
+      "name": "Puppeteer / Marionette Maker",
+      "alias": "STEM.Arts_Design.Puppeteer_Marionette_Maker",
+      "group": "Theater & Performing Arts",
+      "level": "specialization",
+      "description": "Designing, building, and operating physical puppets for performance."
+    },
+    {
+      "_id": "spec_042",
+      "name": "Art Dealer / Gallery Manager",
+      "alias": "STEM.Arts_Design.Art_Dealer_Gallery_Manager",
+      "group": "Arts Management & Education",
+      "level": "specialization",
+      "description": "Negotiating the sale of artworks and managing the careers of artists."
+    },
+    {
+      "_id": "spec_043",
+      "name": "Museum Curator",
+      "alias": "STEM.Arts_Design.Museum_Curator",
+      "group": "Arts Management & Education",
+      "level": "specialization",
+      "description": "Overseeing and organizing the collections and exhibitions of a museum."
+    },
+    {
+      "_id": "spec_044",
+      "name": "Arts Administrator",
+      "alias": "STEM.Arts_Design.Arts_Administrator",
+      "group": "Arts Management & Education",
+      "level": "specialization",
+      "description": "Managing the financial and organizational side of theaters, galleries, or festivals."
+    },
+    {
+      "_id": "spec_045",
+      "name": "Registrar",
+      "alias": "STEM.Arts_Design.Registrar",
+      "group": "Arts Management & Education",
+      "level": "specialization",
+      "description": "Tracking the location, insurance, and movement of museum objects globally."
+    },
+    {
+      "_id": "spec_046",
+      "name": "Art Appraiser",
+      "alias": "STEM.Arts_Design.Art_Appraiser",
+      "group": "Arts Management & Education",
+      "level": "specialization",
+      "description": "Determining the monetary value of art for insurance, estates, or auctions."
+    },
+    {
+      "_id": "spec_047",
+      "name": "Community Arts Worker",
+      "alias": "STEM.Arts_Design.Community_Arts_Worker",
+      "group": "Arts Management & Education",
+      "level": "specialization",
+      "description": "Bringing creative projects into local neighborhoods to foster social cohesion."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "science_student_sample": {
+    "track": "science_track",
+    "summary": {
+      "total_subjects": 9,
+      "breakdown": "3 General + 1 Trade + 3 Core + 2 Electives"
+    },
+    "subjects": [
+      {
+        "type": "General Core",
+        "list": [
+          { "name": "English Language", "code": "ENG" },
+          { "name": "Mathematics", "code": "MATH" },
+          { "name": "Civic Education", "code": "CIVIC" }
+        ]
+      },
+      {
+        "type": "Trade (Vocational)",
+        "list": [
+          { "name": "Computer Hardware and Repairs", "code": "COMP-HW" }
+        ]
+      },
+      {
+        "type": "Track Core",
+        "list": [
+          { "name": "Physics", "code": "PHY" },
+          { "name": "Chemistry", "code": "CHEM" },
+          { "name": "Biology", "code": "BIO" }
+        ]
+      },
+      {
+        "type": "Electives",
+        "list": [
+          { "name": "Further Mathematics", "code": "FUR-MATH" },
+          { "name": "Geography", "code": "GEOG" }
+        ]
+      }
+    ]
+  },
+  "commercial_student_sample": {
+    "track": "business_track",
+    "summary": {
+      "total_subjects": 8,
+      "breakdown": "3 General + 1 Trade + 2 Core + 2 Electives"
+    },
+    "subjects": [
+      {
+        "type": "General Core",
+        "list": [
+          { "name": "English Language", "code": "ENG" },
+          { "name": "Mathematics", "code": "MATH" },
+          { "name": "Civic Education", "code": "CIVIC" }
+        ]
+      },
+      {
+        "type": "Trade (Vocational)",
+        "list": [
+          { "name": "Beauty and Cosmetology", "code": "BEAUT-COSM" }
+        ]
+      },
+      {
+        "type": "Track Core",
+        "list": [
+          { "name": "Financial Accounting", "code": "ACCNT" },
+          { "name": "Commerce", "code": "COMM" }
+        ]
+      },
+      {
+        "type": "Electives",
+        "list": [
+          { "name": "Economics", "code": "ECONS" },
+          { "name": "Marketing", "code": "MKT" }
+        ]
+      }
+    ]
+  },
+  "art_student_sample": {
+    "track": "art_track",
+    "summary": {
+      "total_subjects": 9,      "breakdown": "3 General + 1 Trade + 3 Core + 2 Electives"
+    },
+    "subjects": [
+      {
+        "type": "General Core",
+        "list": [
+          { "name": "English Language", "code": "ENG" },
+          { "name": "Mathematics", "code": "MATH" },
+          { "name": "Civic Education", "code": "CIVIC" }
+        ]
+      },
+      {
+        "type": "Trade (Vocational)",
+        "list": [
+          { "name": "Fashion Design and Garment Making", "code": "FASHION-DESIGN" }
+        ]
+      },
+      {
+        "type": "Track Core",
+        "list": [
+          { "name": "Government", "code": "GOVT" },
+          { "name": "Literature in English", "code": "LIT-ENG" },
+          { "name": "History", "code": "HIST" }
+        ]
+      },
+      {
+        "type": "Electives",
+        "list": [
+          { "name": "Christian Religious Studies", "code": "CRS" },
+          { "name": "Yoruba/Igbo/Hausa", "code": "YOR-IGBO-HAUSA" }
+        ]
+      }
+    ]
+  }
+}

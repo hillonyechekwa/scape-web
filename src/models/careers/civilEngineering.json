@@ -1,0 +1,508 @@
+{
+  "children": [
+    {
+      "_id": "spec_001",
+      "name": "Structural Engineering",
+      "alias": "STEM.Engineering.Structural_Engineering",
+      "group": "Civil and Infrastructure Engineering",
+      "level": "specialization",
+      "description": "Focuses on the integrity and stability of buildings, bridges, and tunnels.",
+      "associatedTraits": [
+        {
+          "trait": "Attention to Detail",
+          "weight": 10
+        },
+        {
+          "trait": "Spatial Reasoning",
+          "weight": 9
+        },
+        {
+          "trait": "Analytical Thinking",
+          "weight": 9
+        }
+      ],
+      "relevantSubjects": [
+        "Physics",
+        "Mathematics",
+        "Technical Drawing"
+      ],
+      "learningPathCriteria": {
+        "difficulty": 8,
+        "requiredModules": [
+          "Structural Analysis",
+          "Materials Mechanics",
+          "Design of Concrete & Steel Structures"
+        ]
+      },
+      "minimumScoreThreshold": 75
+    },
+    {
+      "_id": "spec_002",
+      "name": "Geotechnical Engineering",
+      "alias": "STEM.Engineering.Geotechnical_Engineering",
+      "group": "Civil and Infrastructure Engineering",
+      "level": "specialization",
+      "description": "Deals with soil, rock, mechanics of foundations, and earthquake resilience.",
+      "associatedTraits": [
+        {
+          "trait": "Analytical Thinking",
+          "weight": 9
+        },
+        {
+          "trait": "Problem-Solving",
+          "weight": 9
+        },
+        {
+          "trait": "Practical Thinking",
+          "weight": 8
+        }
+      ],
+      "relevantSubjects": [
+        "Physics",
+        "Chemistry",
+        "Geography"
+      ],
+      "learningPathCriteria": {
+        "difficulty": 8,
+        "requiredModules": [
+          "Soil Mechanics",
+          "Foundation Engineering",
+          "Seismic Analysis"
+        ]
+      },
+      "minimumScoreThreshold": 75
+    },
+    {
+      "_id": "spec_003",
+      "name": "Transportation Engineering",
+      "alias": "STEM.Engineering.Transportation_Engineering",
+      "group": "Civil and Infrastructure Engineering",
+      "level": "specialization",
+      "description": "Design of highways, railways, airports, and mass transit systems.",
+      "associatedTraits": [
+        {
+          "trait": "Systems Thinking",
+          "weight": 9
+        },
+        {
+          "trait": "Spatial Reasoning",
+          "weight": 8
+        },
+        {
+          "trait": "Project Management",
+          "weight": 8
+        }
+      ],
+      "relevantSubjects": [
+        "Mathematics",
+        "Physics",
+        "Geography"
+      ],
+      "learningPathCriteria": {
+        "difficulty": 7,
+        "requiredModules": [
+          "Traffic Flow Theory",
+          "Transportation Planning",
+          "Pavement Design"
+        ]
+      },
+      "minimumScoreThreshold": 70
+    },
+    {
+      "_id": "spec_004",
+      "name": "Railway/Railroad Engineering",
+      "alias": "STEM.Engineering.Railway_Railroad_Engineering",
+      "group": "Civil and Infrastructure Engineering",
+      "level": "specialization",
+      "description": "Specialized degree focusing specifically on track and train systems.",
+      "associatedTraits": [
+        {
+          "trait": "Technical Aptitude",
+          "weight": 9
+        },
+        {
+          "trait": "Attention to Detail",
+          "weight": 9
+        },
+        {
+          "trait": "Systems Thinking",
+          "weight": 8
+        }
+      ],
+      "relevantSubjects": [
+        "Physics",
+        "Mathematics",
+        "Technical Drawing"
+      ],
+      "learningPathCriteria": {
+        "difficulty": 7,
+        "requiredModules": [
+          "Rail Track Mechanics",
+          "Signaling Systems",
+          "Rolling Stock Dynamics"
+        ]
+      },
+      "minimumScoreThreshold": 70
+    },
+    {
+      "_id": "spec_005",
+      "name": "Water Resources Engineering",
+      "alias": "STEM.Engineering.Water_Resources_Engineering",
+      "group": "Civil and Infrastructure Engineering",
+      "level": "specialization",
+      "description": "Management of water supply, irrigation, wastewater, and flood control.",
+      "associatedTraits": [
+        {
+          "trait": "Analytical Thinking",
+          "weight": 9
+        },
+        {
+          "trait": "Environmental Awareness",
+          "weight": 9
+        },
+        {
+          "trait": "Systems Thinking",
+          "weight": 8
+        }
+      ],
+      "relevantSubjects": [
+        "Chemistry",
+        "Biology",
+        "Geography"
+      ],
+      "learningPathCriteria": {
+        "difficulty": 8,
+        "requiredModules": [
+          "Hydrology",
+          "Hydraulic Engineering",
+          "Water Treatment Systems"
+        ]
+      },
+      "minimumScoreThreshold": 75
+    },
+    {
+      "_id": "spec_006",
+      "name": "Coastal & Ocean Engineering",
+      "alias": "STEM.Engineering.Coastal_Ocean_Engineering",
+      "group": "Civil and Infrastructure Engineering",
+      "level": "specialization",
+      "description": "Protection of shorelines, dredging, and design of offshore structures.",
+      "associatedTraits": [
+        {
+          "trait": "Environmental Awareness",
+          "weight": 9
+        },
+        {
+          "trait": "Innovative Thinking",
+          "weight": 8
+        },
+        {
+          "trait": "Analytical Thinking",
+          "weight": 8
+        }
+      ],
+      "relevantSubjects": [
+        "Physics",
+        "Geography",
+        "Chemistry"
+      ],
+      "learningPathCriteria": {
+        "difficulty": 8,
+        "requiredModules": [
+          "Coastal Processes",
+          "Wave Mechanics",
+          "Marine Structure Design"
+        ]
+      },
+      "minimumScoreThreshold": 75
+    },
+    {
+      "_id": "spec_007",
+      "name": "Architectural Engineering",
+      "alias": "STEM.Engineering.Architectural_Engineering",
+      "group": "Civil and Infrastructure Engineering",
+      "level": "specialization",
+      "description": "Integrates building systems (lighting, acoustics, HVAC) with structural design.",
+      "associatedTraits": [
+        {
+          "trait": "Spatial Reasoning",
+          "weight": 10
+        },
+        {
+          "trait": "Creative Thinking",
+          "weight": 8
+        },
+        {
+          "trait": "Systems Thinking",
+          "weight": 8
+        }
+      ],
+      "relevantSubjects": [
+        "Physics",
+        "Art & Design",
+        "Mathematics"
+      ],
+      "learningPathCriteria": {
+        "difficulty": 7,
+        "requiredModules": [
+          "Building Systems Integration",
+          "Sustainable Design",
+          "Architectural Acoustics"
+        ]
+      },
+      "minimumScoreThreshold": 70
+    },
+    {
+      "_id": "spec_008",
+      "name": "Construction Engineering & Management",
+      "alias": "STEM.Engineering.Construction_Engineering_Management",
+      "group": "Civil and Infrastructure Engineering",
+      "level": "specialization",
+      "description": "Focuses on the on-site execution, project management, and logistics of building.",
+      "associatedTraits": [
+        {
+          "trait": "Project Management",
+          "weight": 10
+        },
+        {
+          "trait": "Practical Thinking",
+          "weight": 9
+        },
+        {
+          "trait": "Leadership",
+          "weight": 8
+        }
+      ],
+      "relevantSubjects": [
+        "Mathematics",
+        "Business Studies",
+        "Technical Drawing"
+      ],
+      "learningPathCriteria": {
+        "difficulty": 7,
+        "requiredModules": [
+          "Construction Methods",
+          "Cost Estimation",
+          "Site Safety Management"
+        ]
+      },
+      "minimumScoreThreshold": 70
+    },
+    {
+      "_id": "spec_009",
+      "name": "Environmental Engineering",
+      "alias": "STEM.Engineering.Environmental_Engineering",
+      "group": "Civil and Infrastructure Engineering",
+      "level": "specialization",
+      "description": "Pollution control, waste management, recycling, and public health.",
+      "associatedTraits": [
+        {
+          "trait": "Environmental Awareness",
+          "weight": 10
+        },
+        {
+          "trait": "Analytical Thinking",
+          "weight": 9
+        },
+        {
+          "trait": "Problem-Solving",
+          "weight": 8
+        }
+      ],
+      "relevantSubjects": [
+        "Chemistry",
+        "Biology",
+        "Geography"
+      ],
+      "learningPathCriteria": {
+        "difficulty": 8,
+        "requiredModules": [
+          "Environmental Chemistry",
+          "Waste Treatment Technology",
+          "Air Quality Management"
+        ]
+      },
+      "minimumScoreThreshold": 75
+    },
+    {
+      "_id": "spec_010",
+      "name": "Urban/Municipal Engineering",
+      "alias": "STEM.Engineering.Urban_Municipal_Engineering",
+      "group": "Civil and Infrastructure Engineering",
+      "level": "specialization",
+      "description": "Planning and managing public infrastructure for cities.",
+      "associatedTraits": [
+        {
+          "trait": "Systems Thinking",
+          "weight": 9
+        },
+        {
+          "trait": "Project Management",
+          "weight": 8
+        },
+        {
+          "trait": "Social Awareness",
+          "weight": 7
+        }
+      ],
+      "relevantSubjects": [
+        "Geography",
+        "Mathematics",
+        "Social Studies"
+      ],
+      "learningPathCriteria": {
+        "difficulty": 7,
+        "requiredModules": [
+          "Urban Planning Principles",
+          "Public Works Management",
+          "Infrastructure Systems"
+        ]
+      },
+      "minimumScoreThreshold": 70
+    },
+    {
+      "_id": "spec_011",
+      "name": "Mining Engineering",
+      "alias": "STEM.Engineering.Mining_Engineering",
+      "group": "Civil and Infrastructure Engineering",
+      "level": "specialization",
+      "description": "Extraction of minerals, mine design, and underground safety.",
+      "associatedTraits": [
+        {
+          "trait": "Practical Thinking",
+          "weight": 9
+        },
+        {
+          "trait": "Risk Assessment",
+          "weight": 9
+        },
+        {
+          "trait": "Technical Aptitude",
+          "weight": 8
+        }
+      ],
+      "relevantSubjects": [
+        "Chemistry",
+        "Physics",
+        "Geography"
+      ],
+      "learningPathCriteria": {
+        "difficulty": 9,
+        "requiredModules": [
+          "Rock Mechanics",
+          "Mine Ventilation",
+          "Mineral Processing"
+        ]
+      },
+      "minimumScoreThreshold": 80
+    },
+    {
+      "_id": "spec_012",
+      "name": "Geological Engineering",
+      "alias": "STEM.Engineering.Geological_Engineering",
+      "group": "Civil and Infrastructure Engineering",
+      "level": "specialization",
+      "description": "Integrating geology with engineering for dams, mines, and hazard mitigation.",
+      "associatedTraits": [
+        {
+          "trait": "Analytical Thinking",
+          "weight": 9
+        },
+        {
+          "trait": "Problem-Solving",
+          "weight": 9
+        },
+        {
+          "trait": "Attention to Detail",
+          "weight": 8
+        }
+      ],
+      "relevantSubjects": [
+        "Geography",
+        "Chemistry",
+        "Physics"
+      ],
+      "learningPathCriteria": {
+        "difficulty": 8,
+        "requiredModules": [
+          "Engineering Geology",
+          "Geohazard Assessment",
+          "Site Investigation Methods"
+        ]
+      },
+      "minimumScoreThreshold": 75
+    },
+    {
+      "_id": "spec_013",
+      "name": "Surveying / Geomatics Engineering",
+      "alias": "STEM.Engineering.Surveying_Geomatics_Engineering",
+      "group": "Civil and Infrastructure Engineering",
+      "level": "specialization",
+      "description": "Precise measurement, mapping, GPS, and spatial data analysis.",
+      "associatedTraits": [
+        {
+          "trait": "Attention to Detail",
+          "weight": 10
+        },
+        {
+          "trait": "Technical Aptitude",
+          "weight": 9
+        },
+        {
+          "trait": "Spatial Reasoning",
+          "weight": 9
+        }
+      ],
+      "relevantSubjects": [
+        "Mathematics",
+        "Geography",
+        "Computer Science"
+      ],
+      "learningPathCriteria": {
+        "difficulty": 7,
+        "requiredModules": [
+          "Geodesy",
+          "Cartography",
+          "Remote Sensing"
+        ]
+      },
+      "minimumScoreThreshold": 70
+    },
+    {
+      "_id": "spec_014",
+      "name": "Smart City Engineering",
+      "alias": "STEM.Engineering.Smart_City_Engineering",
+      "group": "Civil and Infrastructure Engineering",
+      "level": "specialization",
+      "description": "Emerging field focusing on IoT and data integration in urban planning.",
+      "associatedTraits": [
+        {
+          "trait": "Innovative Thinking",
+          "weight": 10
+        },
+        {
+          "trait": "Systems Thinking",
+          "weight": 9
+        },
+        {
+          "trait": "Technical Aptitude",
+          "weight": 8
+        }
+      ],
+      "relevantSubjects": [
+        "Computer Science",
+        "Mathematics",
+        "Geography"
+      ],
+      "learningPathCriteria": {
+        "difficulty": 8,
+        "requiredModules": [
+          "IoT Systems",
+          "Urban Data Analytics",
+          "Smart Infrastructure Design"
+        ]
+      },
+      "minimumScoreThreshold": 75
+    }
+  ]
+}

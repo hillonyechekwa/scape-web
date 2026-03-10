@@ -1,0 +1,500 @@
+{
+  "children": [
+    {
+      "_id": "spec_001",
+      "name": "Structural Engineering",
+      "alias": "STEM.Engineering.Structural_Engineering",
+      "group": "Civil and Infrastructure Engineering",
+      "level": "specialization",
+      "description": "Focuses on the integrity and stability of buildings, bridges, and tunnels."
+    },
+    {
+      "_id": "spec_002",
+      "name": "Geotechnical Engineering",
+      "alias": "STEM.Engineering.Geotechnical_Engineering",
+      "group": "Civil and Infrastructure Engineering",
+      "level": "specialization",
+      "description": "Deals with soil, rock, mechanics of foundations, and earthquake resilience."
+    },
+    {
+      "_id": "spec_003",
+      "name": "Transportation Engineering",
+      "alias": "STEM.Engineering.Transportation_Engineering",
+      "group": "Civil and Infrastructure Engineering",
+      "level": "specialization",
+      "description": "Design of highways, railways, airports, and mass transit systems."
+    },
+    {
+      "_id": "spec_004",
+      "name": "Railway/Railroad Engineering",
+      "alias": "STEM.Engineering.Railway_Railroad_Engineering",
+      "group": "Civil and Infrastructure Engineering",
+      "level": "specialization",
+      "description": "Specialized degree focusing specifically on track and train systems."
+    },
+    {
+      "_id": "spec_005",
+      "name": "Water Resources Engineering",
+      "alias": "STEM.Engineering.Water_Resources_Engineering",
+      "group": "Civil and Infrastructure Engineering",
+      "level": "specialization",
+      "description": "Management of water supply, irrigation, wastewater, and flood control."
+    },
+    {
+      "_id": "spec_006",
+      "name": "Coastal & Ocean Engineering",
+      "alias": "STEM.Engineering.Coastal_Ocean_Engineering",
+      "group": "Civil and Infrastructure Engineering",
+      "level": "specialization",
+      "description": "Protection of shorelines, dredging, and design of offshore structures."
+    },
+    {
+      "_id": "spec_007",
+      "name": "Architectural Engineering",
+      "alias": "STEM.Engineering.Architectural_Engineering",
+      "group": "Civil and Infrastructure Engineering",
+      "level": "specialization",
+      "description": "Integrates building systems (lighting, acoustics, HVAC) with structural design."
+    },
+    {
+      "_id": "spec_008",
+      "name": "Construction Engineering & Management",
+      "alias": "STEM.Engineering.Construction_Engineering_Management",
+      "group": "Civil and Infrastructure Engineering",
+      "level": "specialization",
+      "description": "Focuses on the on-site execution, project management, and logistics of building."
+    },
+    {
+      "_id": "spec_009",
+      "name": "Environmental Engineering",
+      "alias": "STEM.Engineering.Environmental_Engineering",
+      "group": "Civil and Infrastructure Engineering",
+      "level": "specialization",
+      "description": "Pollution control, waste management, recycling, and public health."
+    },
+    {
+      "_id": "spec_010",
+      "name": "Urban/Municipal Engineering",
+      "alias": "STEM.Engineering.Urban_Municipal_Engineering",
+      "group": "Civil and Infrastructure Engineering",
+      "level": "specialization",
+      "description": "Planning and managing public infrastructure for cities."
+    },
+    {
+      "_id": "spec_011",
+      "name": "Mining Engineering",
+      "alias": "STEM.Engineering.Mining_Engineering",
+      "group": "Civil and Infrastructure Engineering",
+      "level": "specialization",
+      "description": "Extraction of minerals, mine design, and underground safety."
+    },
+    {
+      "_id": "spec_012",
+      "name": "Geological Engineering",
+      "alias": "STEM.Engineering.Geological_Engineering",
+      "group": "Civil and Infrastructure Engineering",
+      "level": "specialization",
+      "description": "Integrating geology with engineering for dams, mines, and hazard mitigation."
+    },
+    {
+      "_id": "spec_013",
+      "name": "Surveying / Geomatics Engineering",
+      "alias": "STEM.Engineering.Surveying_Geomatics_Engineering",
+      "group": "Civil and Infrastructure Engineering",
+      "level": "specialization",
+      "description": "Precise measurement, mapping, GPS, and spatial data analysis."
+    },
+    {
+      "_id": "spec_014",
+      "name": "Smart City Engineering",
+      "alias": "STEM.Engineering.Smart_City_Engineering",
+      "group": "Civil and Infrastructure Engineering",
+      "level": "specialization",
+      "description": "Emerging field focusing on IoT and data integration in urban planning."
+    },
+    {
+      "_id": "spec_015",
+      "name": "Computer Engineering",
+      "alias": "STEM.Engineering.Computer_Engineering",
+      "group": "Electrical & Computer Engineering",
+      "level": "specialization",
+      "description": "Combining electrical engineering and computer science to develop hardware and software systems"
+    },
+    {
+      "_id": "spec_016",
+      "name": "Mechatronics Engineering",
+      "alias": "STEM.Engineering.Mechatronics_Engineering",
+      "group": "Electrical & Computer Engineering",
+      "level": "specialization",
+      "description": "Integrating mechanical, electrical, and computer systems for robotics and automation"
+    },
+    {
+      "_id": "spec_017",
+      "name": "Electronic Engineering",
+      "alias": "STEM.Engineering.Electronic_Engineering",
+      "group": "Electrical & Computer Engineering",
+      "level": "specialization",
+      "description": "Focuses on small-scale circuits, transistors, and microchips."
+    },
+    {
+      "_id": "spec_018",
+      "name": "Software Engineering",
+      "alias": "STEM.Engineering.Software_Engineering",
+      "group": "Electrical & Computer Engineering",
+      "level": "specialization",
+      "description": "Systematic design, development, and maintenance of software systems."
+    },
+    {
+      "_id": "spec_019",
+      "name": "Telecommunications Engineering",
+      "alias": "STEM.Engineering.Telecommunications_Engineering",
+      "group": "Electrical & Computer Engineering",
+      "level": "specialization",
+      "description": "Wireless networks, satellites, fiber optics, and signal processing."
+    },
+    {
+      "_id": "spec_020",
+      "name": "Power Systems Engineering",
+      "alias": "STEM.Engineering.Power_Systems_Engineering",
+      "group": "Electrical & Computer Engineering",
+      "level": "specialization",
+      "description": "High-voltage grids, transformers, and renewable energy distribution."
+    },
+    {
+      "_id": "spec_021",
+      "name": "Instrumentation & Control Engineering",
+      "alias": "STEM.Engineering.Instrumentation_Control_Engineering",
+      "group": "Electrical & Computer Engineering",
+      "level": "specialization",
+      "description": "Design of sensors and automated control loops for factories."
+    },
+    {
+      "_id": "spec_022",
+      "name": "Optical / Photonics Engineering",
+      "alias": "STEM.Engineering.Optical_Photonics_Engineering",
+      "group": "Electrical & Computer Engineering",
+      "level": "specialization",
+      "description": "Utilization of light, lasers, fiber optics, and imaging systems."
+    },
+    {
+      "_id": "spec_023",
+      "name": "Network Engineering",
+      "alias": "STEM.Engineering.Network_Engineering",
+      "group": "Electrical & Computer Engineering",
+      "level": "specialization",
+      "description": "Design and security of large-scale computer networks and internet infrastructure."
+    },
+    {
+      "_id": "spec_024",
+      "name": "Microelectronic / Semiconductor Engineering",
+      "alias": "STEM.Engineering.Microelectronic_Semiconductor_Engineering",
+      "group": "Electrical & Computer Engineering",
+      "level": "specialization",
+      "description": "Fabrication and design of semiconductor devices."
+    },
+    {
+      "_id": "spec_025",
+      "name": "Quantum Engineering",
+      "alias": "STEM.Engineering.Quantum_Engineering",
+      "group": "Electrical & Computer Engineering",
+      "level": "specialization",
+      "description": "Emerging field focusing on quantum computing and sensing hardware."
+    },
+    {
+      "_id": "spec_026",
+      "name": "Cybersecurity Engineering",
+      "alias": "STEM.Engineering.Cybersecurity_Engineering",
+      "group": "Electrical & Computer Engineering",
+      "level": "specialization",
+      "description": "Designing secure hardware and critical infrastructure systems."
+    },
+    {
+      "_id": "spec_027",
+      "name": "Broadcast Engineering",
+      "alias": "STEM.Engineering.Broadcast_Engineering",
+      "group": "Electrical & Computer Engineering",
+      "level": "specialization",
+      "description": "Technical management of radio and television transmission systems."
+    },
+    {
+      "_id": "spec_028",
+      "name": "Industrial Engineering",
+      "alias": "STEM.Engineering.Industrial_Engineering",
+      "group": "Specialized, Regional, and Niche Degrees",
+      "level": "specialization",
+      "description": "Optimization of complex processes, systems, and organizations."
+    },
+    {
+      "_id": "spec_029",
+      "name": "Systems Engineering",
+      "alias": "STEM.Engineering.Systems_Engineering",
+      "group": "Specialized, Regional, and Niche Degrees",
+      "level": "specialization",
+      "description": "Interdisciplinary management of large, complex engineering projects."
+    },
+    {
+      "_id": "spec_030",
+      "name": "Agricultural / Biosystems Engineering",
+      "alias": "STEM.Engineering.Agricultural_Biosystems_Engineering",
+      "group": "Specialized, Regional, and Niche Degrees",
+      "level": "specialization",
+      "description": "Farm machinery, soil conservation, and biofuels."
+    },
+    {
+      "_id": "spec_031",
+      "name": "Safety / Fire Protection Engineering",
+      "alias": "STEM.Engineering.Safety_Fire_Protection_Engineering",
+      "group": "Specialized, Regional, and Niche Degrees",
+      "level": "specialization",
+      "description": "Design of fire suppression systems, exits, and safety protocols."
+    },
+    {
+      "_id": "spec_032",
+      "name": "Financial Engineering",
+      "alias": "STEM.Engineering.Financial_Engineering",
+      "group": "Specialized, Regional, and Niche Degrees",
+      "level": "specialization",
+      "description": "Applying engineering math to financial markets."
+    },
+    {
+      "_id": "spec_033",
+      "name": "Entertainment Engineering",
+      "alias": "STEM.Engineering.Entertainment_Engineering",
+      "group": "Specialized, Regional, and Niche Degrees",
+      "level": "specialization",
+      "description": "Engineering for stage mechanics, theme parks, and show control."
+    },
+    {
+      "_id": "spec_034",
+      "name": "Packaging Engineering",
+      "alias": "STEM.Engineering.Packaging_Engineering",
+      "group": "Specialized, Regional, and Niche Degrees",
+      "level": "specialization",
+      "description": "Design of product packaging for protection, preservation, and logistics."
+    },
+    {
+      "_id": "spec_035",
+      "name": "Forest / Forestry Engineering",
+      "alias": "STEM.Engineering.Forest_Forestry_Engineering",
+      "group": "Specialized, Regional, and Niche Degrees",
+      "level": "specialization",
+      "description": "Engineering solutions for forest management, logging, and road building."
+    },
+    {
+      "_id": "spec_036",
+      "name": "Ecological Engineering",
+      "alias": "STEM.Engineering.Ecological_Engineering",
+      "group": "Specialized, Regional, and Niche Degrees",
+      "level": "specialization",
+      "description": "Designing ecosystems for remediation (e.g., artificial wetlands)."
+    },
+    {
+      "_id": "spec_037",
+      "name": "Sustainability / Renewable Energy Engineering",
+      "alias": "STEM.Engineering.Sustainability_Renewable_Energy_Engineering",
+      "group": "Specialized, Regional, and Niche Degrees",
+      "level": "specialization",
+      "description": "Solar, wind, geothermal, and green building technologies."
+    },
+    {
+      "_id": "spec_038",
+      "name": "Humanitarian Engineering",
+      "alias": "STEM.Engineering.Humanitarian_Engineering",
+      "group": "Specialized, Regional, and Niche Degrees",
+      "level": "specialization",
+      "description": "Engineering solutions for low-resource communities."
+    },
+    {
+      "_id": "spec_039",
+      "name": "Leather Technology",
+      "alias": "STEM.Engineering.Leather_Technology",
+      "group": "Specialized, Regional, and Niche Degrees",
+      "level": "specialization",
+      "description": "Chemistry and processing of leather."
+    },
+    {
+      "_id": "spec_040",
+      "name": "Jute & Fiber Technology",
+      "alias": "STEM.Engineering.Jute_Fiber_Technology",
+      "group": "Specialized, Regional, and Niche Degrees",
+      "level": "specialization",
+      "description": "Processing of natural fibers like jute."
+    },
+    {
+      "_id": "spec_041",
+      "name": "Sugar Technology",
+      "alias": "STEM.Engineering.Sugar_Technology",
+      "group": "Specialized, Regional, and Niche Degrees",
+      "level": "specialization",
+      "description": "Chemistry and engineering of sugar production."
+    },
+    {
+      "_id": "spec_042",
+      "name": "Carpet & Textile Technology",
+      "alias": "STEM.Engineering.Carpet_Textile_Technology",
+      "group": "Specialized, Regional, and Niche Degrees",
+      "level": "specialization",
+      "description": "Specialized engineering for carpet manufacturing."
+    },
+    {
+      "_id": "spec_043",
+      "name": "Printing Technology / Engineering",
+      "alias": "STEM.Engineering.Printing_Technology_Engineering",
+      "group": "Specialized, Regional, and Niche Degrees",
+      "level": "specialization",
+      "description": "Engineering of modern printing presses and 3D printing systems."
+    },
+    {
+      "_id": "spec_044",
+      "name": "Dairy Technology / Engineering",
+      "alias": "STEM.Engineering.Dairy_Technology_Engineering",
+      "group": "Specialized, Regional, and Niche Degrees",
+      "level": "specialization",
+      "description": "Industrial processing of milk and dairy products."
+    },
+    {
+      "_id": "spec_045",
+      "name": "Forensic Engineering",
+      "alias": "STEM.Engineering.Forensic_Engineering",
+      "group": "Specialized, Regional, and Niche Degrees",
+      "level": "specialization",
+      "description": "Investigating material and structural failures for legal contexts."
+    },
+    {
+      "_id": "spec_046",
+      "name": "Explosives Engineering",
+      "alias": "STEM.Engineering.Explosives_Engineering",
+      "group": "Specialized, Regional, and Niche Degrees",
+      "level": "specialization",
+      "description": "Chemistry and mechanics of blasting."
+    },
+    {
+      "_id": "spec_047",
+      "name": "Military / Combat Engineering",
+      "alias": "STEM.Engineering.Military_Combat_Engineering",
+      "group": "Specialized, Regional, and Niche Degrees",
+      "level": "specialization",
+      "description": "Field engineering for defense and fortification."
+    },
+    {
+      "_id": "spec_048",
+      "name": "Mechanical Engineering (General)",
+      "alias": "STEM.Engineering.Mechanical_Engineering_General",
+      "group": "Mechanical and Aerospace Engineering",
+      "level": "specialization",
+      "description": "The study of machines, energy systems, movement, and thermodynamics."
+    },
+    {
+      "_id": "spec_049",
+      "name": "Aerospace Engineering",
+      "alias": "STEM.Engineering.Aerospace_Engineering",
+      "group": "Mechanical and Aerospace Engineering",
+      "level": "specialization",
+      "description": "Design and development of aircraft and spacecraft."
+    },
+    {
+      "_id": "spec_050",
+      "name": "Aeronautical Engineering",
+      "alias": "STEM.Engineering.Aeronautical_Engineering",
+      "group": "Mechanical and Aerospace Engineering",
+      "level": "specialization",
+      "description": "Specifically focused on flight within the Earth's atmosphere."
+    },
+    {
+      "_id": "spec_051",
+      "name": "Astronautical Engineering",
+      "alias": "STEM.Engineering.Astronautical_Engineering",
+      "group": "Mechanical and Aerospace Engineering",
+      "level": "specialization",
+      "description": "Specifically focused on spacecraft, rockets, and orbital mechanics."
+    },
+    {
+      "_id": "spec_052",
+      "name": "Automotive / Automobile Engineering",
+      "alias": "STEM.Engineering.Automotive_Automobile_Engineering",
+      "group": "Mechanical and Aerospace Engineering",
+      "level": "specialization",
+      "description": "Design, manufacturing, and operation of cars, trucks, and motorcycles."
+    },
+    {
+      "_id": "spec_053",
+      "name": "Marine / Naval Architecture Engineering",
+      "alias": "STEM.Engineering.Marine_Naval_Architecture_Engineering",
+      "group": "Mechanical and Aerospace Engineering",
+      "level": "specialization",
+      "description": "Design of ships, submarines, boats, and floating structures."
+    },
+    {
+      "_id": "spec_054",
+      "name": "Manufacturing / Production Engineering",
+      "alias": "STEM.Engineering.Manufacturing_Production_Engineering",
+      "group": "Mechanical and Aerospace Engineering",
+      "level": "specialization",
+      "description": "Optimization of tools, assembly lines, and factory workflows."
+    },
+    {
+      "_id": "spec_055",
+      "name": "Industrial Design Engineering",
+      "alias": "STEM.Engineering.Industrial_Design_Engineering",
+      "group": "Mechanical and Aerospace Engineering",
+      "level": "specialization",
+      "description": "Blends engineering with artistic product design and ergonomics."
+    },
+    {
+      "_id": "spec_056",
+      "name": "Mechatronics Engineering",
+      "alias": "STEM.Engineering.Mechatronics_Engineering",
+      "group": "Mechanical and Aerospace Engineering",
+      "level": "specialization",
+      "description": "A hybrid of mechanical, electronic, and computer control systems."
+    },
+    {
+      "_id": "spec_057",
+      "name": "Robotics Engineering",
+      "alias": "STEM.Engineering.Robotics_Engineering",
+      "group": "Mechanical and Aerospace Engineering",
+      "level": "specialization",
+      "description": "The design, construction, and AI programming of autonomous robots."
+    },
+    {
+      "_id": "spec_058",
+      "name": "Thermal & Energy Engineering",
+      "alias": "STEM.Engineering.Thermal_Energy_Engineering",
+      "group": "Mechanical and Aerospace Engineering",
+      "level": "specialization",
+      "description": "HVAC, thermodynamics, and power plant systems."
+    },
+    {
+      "_id": "spec_059",
+      "name": "Nuclear Engineering",
+      "alias": "STEM.Engineering.Nuclear_Engineering",
+      "group": "Mechanical and Aerospace Engineering",
+      "level": "specialization",
+      "description": "Fission, fusion, radiation protection, and nuclear power generation."
+    },
+    {
+      "_id": "spec_060",
+      "name": "Sports Engineering",
+      "alias": "STEM.Engineering.Sports_Engineering",
+      "group": "Mechanical and Aerospace Engineering",
+      "level": "specialization",
+      "description": "Design of high-performance sports equipment, apparel, and stadium technology."
+    },
+    {
+      "_id": "spec_061",
+      "name": "Maintenance Engineering",
+      "alias": "STEM.Engineering.Maintenance_Engineering",
+      "group": "Mechanical and Aerospace Engineering",
+      "level": "specialization",
+      "description": "Focuses on the reliability and lifecycle management of industrial machinery."
+    },
+    {
+      "_id": "spec_062",
+      "name": "Acoustical Engineering",
+      "alias": "STEM.Engineering.Acoustical_Engineering",
+      "group": "Mechanical and Aerospace Engineering",
+      "level": "specialization",
+      "description": "Management of sound, vibration, and noise control."
+    }
+  ]
+}

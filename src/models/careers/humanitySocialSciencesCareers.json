@@ -1,0 +1,363 @@
+{
+  "children": [
+    // Political Science, Governance & Diplomacy Groups
+    {
+      "_id": "spec_001",
+      "name": "Foreign Service Officer / Diplomat",
+      "alias": "STEM.Social_Sciences.Foreign_Service_Officer_Diplomat",
+      "group": "Political Science, Governance & Diplomacy",
+      "level": "specialization",
+      "description": "Representing national interests abroad and negotiating international agreements."
+    },
+    {
+      "_id": "spec_002",
+      "name": "Policy Analyst",
+      "alias": "STEM.Social_Sciences.Policy_Analyst",
+      "group": "Political Science, Governance & Diplomacy",
+      "level": "specialization",
+      "description": "Researching and recommending policies to government agencies, think tanks, or NGOs."
+    },
+    {
+      "_id": "spec_003",
+      "name": "Intelligence Analyst",
+      "alias": "STEM.Social_Sciences.Intelligence_Analyst",
+      "group": "Political Science, Governance & Diplomacy",
+      "level": "specialization",
+      "description": "Gathering and interpreting geopolitical data to assess security threats for national agencies."
+    },
+    {
+      "_id": "spec_004",
+      "name": "Legislative Assistant",
+      "alias": "STEM.Social_Sciences.Legislative_Assistant",
+      "group": "Political Science, Governance & Diplomacy",
+      "level": "specialization",
+      "description": "Conducting research, drafting bills, and responding to constituents for elected officials."
+    },
+    {
+      "_id": "spec_005",
+      "name": "Campaign Manager / Political Consultant",
+      "alias": "STEM.Social_Sciences.Campaign_Manager_Political_Consultant",
+      "group": "Political Science, Governance & Diplomacy",
+      "level": "specialization",
+      "description": "Planning election strategies, fundraising, and messaging for candidates."
+    },
+    {
+      "_id": "spec_006",
+      "name": "Lobbyist / Public Interest Representative",
+      "alias": "STEM.Social_Sciences.Lobbyist_Public_Interest_Representative",
+      "group": "Political Science, Governance & Diplomacy",
+      "level": "specialization",
+      "description": "Representing specific organizations or causes to influence legislative decisions."
+    },
+    {
+      "_id": "spec_007",
+      "name": "Public Affairs Specialist",
+      "alias": "STEM.Social_Sciences.Public_Affairs_Specialist",
+      "group": "Political Science, Governance & Diplomacy",
+      "level": "specialization",
+      "description": "Managing communication between an organization and the government or the media."
+    },
+    {
+      "_id": "spec_008",
+      "name": "International Development Specialist",
+      "alias": "STEM.Social_Sciences.International_Development_Specialist",
+      "group": "Political Science, Governance & Diplomacy",
+      "level": "specialization",
+      "description": "Designing and implementing programs to improve social or political conditions in developing nations."
+    },
+    // Sociology, Anthropology & Cultural Studies Groups
+    {
+      "_id": "spec_009",
+      "name": "Sociologist",
+      "alias": "STEM.Social_Sciences.Sociologist",
+      "group": "Sociology, Anthropology & Cultural Studies",
+      "level": "specialization",
+      "description": "Studying social behavior, institutions, and groups through qualitative and quantitative research."
+    },
+    {
+      "_id": "spec_010",
+      "name": "Anthropologist",
+      "alias": "STEM.Social_Sciences.Anthropologist",
+      "group": "Sociology, Anthropology & Cultural Studies",
+      "level": "specialization",
+      "description": "Researching human origins, physical development, and cultural evolution."
+    },
+    {
+      "_id": "spec_011",
+      "name": "Cultural Resource Manager",
+      "alias": "STEM.Social_Sciences.Cultural_Resource_Manager",
+      "group": "Sociology, Anthropology & Cultural Studies",
+      "level": "specialization",
+      "description": "Managing and protecting archaeological and historical sites to ensure legal compliance."
+    },
+    {
+      "_id": "spec_012",
+      "name": "Demographer / Population Analyst",
+      "alias": "STEM.Social_Sciences.Demographer_Population_Analyst",
+      "group": "Sociology, Anthropology & Cultural Studies",
+      "level": "specialization",
+      "description": "Analyzing data on population trends, such as birth rates, aging, and migration."
+    },
+    {
+      "_id": "spec_013",
+      "name": "Ethnographer",
+      "alias": "STEM.Social_Sciences.Ethnographer",
+      "group": "Sociology, Anthropology & Cultural Studies",
+      "level": "specialization",
+      "description": "Conducting immersive, long-term field research to understand specific cultural groups or sub-cultures."
+    },
+    {
+      "_id": "spec_014",
+      "name": "Museum Curator / Archivist",
+      "alias": "STEM.Social_Sciences.Museum_Curator_Archivist",
+      "group": "Sociology, Anthropology & Cultural Studies",
+      "level": "specialization",
+      "description": "Managing, preserving, and displaying historically or culturally significant collections."
+    },
+    {
+      "_id": "spec_015",
+      "name": "Forensic Criminologist",
+      "alias": "STEM.Social_Sciences.Forensic_Criminologist",
+      "group": "Sociology, Anthropology & Cultural Studies",
+      "level": "specialization",
+      "description": "Using sociological and psychological insights to investigate criminal patterns and behavioral motives."
+    },
+    // Law, Justice & Human Rights Groups
+    {
+      "_id": "spec_016",
+      "name": "Human Rights Advocate / Activist",
+      "alias": "STEM.Social_Sciences.Human_Rights_Advocate_Activist",
+      "group": "Law, Justice & Human Rights",
+      "level": "specialization",
+      "description": "Working with international bodies (e.g., Amnesty International) to protect marginalized groups."
+    },
+    {
+      "_id": "spec_017",
+      "name": "Paralegal / Legal Researcher",
+      "alias": "STEM.Social_Sciences.Paralegal_Legal_Researcher",
+      "group": "Law, Justice & Human Rights",
+      "level": "specialization",
+      "description": "Assisting lawyers by performing legal research and drafting documents."
+    },
+    {
+      "_id": "spec_018",
+      "name": "Civil Rights Attorney",
+      "alias": "STEM.Social_Sciences.Civil_Rights_Attorney",
+      "group": "Law, Justice & Human Rights",
+      "level": "specialization",
+      "description": "Specializing in cases involving discrimination and the protection of constitutional rights."
+    },
+    {
+      "_id": "spec_019",
+      "name": "Juvenile Justice Specialist",
+      "alias": "STEM.Social_Sciences.Juvenile_Justice_Specialist",
+      "group": "Law, Justice & Human Rights",
+      "level": "specialization",
+      "description": "Working within the legal system to support and rehabilitate young offenders."
+    },
+    {
+      "_id": "spec_020",
+      "name": "Mediator / Arbitrator",
+      "alias": "STEM.Social_Sciences.Mediator_Arbitrator",
+      "group": "Law, Justice & Human Rights",
+      "level": "specialization",
+      "description": "Facilitating the resolution of disputes outside the court system."
+    },
+    {
+      "_id": "spec_021",
+      "name": "Victim Support Worker",
+      "alias": "STEM.Social_Sciences.Victim_Support_Worker",
+      "group": "Law, Justice & Human Rights",
+      "level": "specialization",
+      "description": "Providing emotional and procedural support to victims of crime or trauma."
+    },
+    // Language, Linguistics & Communication Groups
+    {
+      "_id": "spec_022",
+      "name": "Lexicographer",
+      "alias": "STEM.Social_Sciences.Lexicographer",
+      "group": "Language, Linguistics & Communication",
+      "level": "specialization",
+      "description": "Compiling and editing dictionaries, focusing on the evolution of words."
+    },
+    {
+      "_id": "spec_023",
+      "name": "Speech and Language Therapist",
+      "alias": "STEM.Social_Sciences.Speech_Language_Therapist",
+      "group": "Language, Linguistics & Communication",
+      "level": "specialization",
+      "description": "Diagnosing and treating communication and swallowing disorders."
+    },
+    {
+      "_id": "spec_024",
+      "name": "Computational Linguist",
+      "alias": "STEM.Social_Sciences.Computational_Linguist",
+      "group": "Language, Linguistics & Communication",
+      "level": "specialization",
+      "description": "Applying linguistics to natural language processing and AI development."
+    },
+    {
+      "_id": "spec_025",
+      "name": "Translator / Interpreter",
+      "alias": "STEM.Social_Sciences.Translator_Interpreter",
+      "group": "Language, Linguistics & Communication",
+      "level": "specialization",
+      "description": "Converting spoken or written information from one language to another for diplomacy or business."
+    },
+    {
+      "_id": "spec_026",
+      "name": "Copyeditor / Proofreader",
+      "alias": "STEM.Social_Sciences.Copyeditor_Proofreader",
+      "group": "Language, Linguistics & Communication",
+      "level": "specialization",
+      "description": "Ensuring the accuracy and clarity of written content for publishers or corporations."
+    },
+    {
+      "_id": "spec_027",
+      "name": "Technical Writer",
+      "alias": "STEM.Social_Sciences.Technical_Writer",
+      "group": "Language, Linguistics & Communication",
+      "level": "specialization",
+      "description": "Creating instruction manuals and support documents for complex products or systems."
+    },
+    // Social Work, Psychology & Mental Health Groups
+    {
+      "_id": "spec_028",
+      "name": "Social Worker / Community Service Manager",
+      "alias": "STEM.Social_Sciences.Social_Worker_Community_Service_Manager",
+      "group": "Social Work, Psychology & Mental Health",
+      "level": "specialization",
+      "description": "Coordinating public welfare programs and assisting vulnerable populations."
+    },
+    {
+      "_id": "spec_029",
+      "name": "Industrial-Organizational Psychologist",
+      "alias": "STEM.Social_Sciences.Industrial_Organizational_Psychologist",
+      "group": "Social Work, Psychology & Mental Health",
+      "level": "specialization",
+      "description": "Studying human behavior in the workplace to improve productivity and culture."
+    },
+    {
+      "_id": "spec_030",
+      "name": "Dance/Movement Therapist",
+      "alias": "STEM.Social_Sciences.Dance_Movement_Therapist",
+      "group": "Social Work, Psychology & Mental Health",
+      "level": "specialization",
+      "description": "Using movement psychotherapeutically to promote emotional and physical integration."
+    },
+    {
+      "_id": "spec_031",
+      "name": "Child and Youth Care Practitioner",
+      "alias": "STEM.Social_Sciences.Child_Youth_Care_Practitioner",
+      "group": "Social Work, Psychology & Mental Health",
+      "level": "specialization",
+      "description": "Specializing in the development and protection of children in high-risk environments."
+    },
+    {
+      "_id": "spec_032",
+      "name": "Exercise Physiologist / Specialist",
+      "alias": "STEM.Social_Sciences.Exercise_Physiologist_Specialist",
+      "group": "Social Work, Psychology & Mental Health",
+      "level": "specialization",
+      "description": "Analyzing physical health and responses to activity for wellness."
+    },
+    // Media, Journalism & Digital Humanities Groups
+    {
+      "_id": "spec_033",
+      "name": "Political Commentator / Journalist",
+      "alias": "STEM.Social_Sciences.Political_Commentator_Journalist",
+      "group": "Media, Journalism & Digital Humanities",
+      "level": "specialization",
+      "description": "Reporting on and analyzing political events for broadcast or print media."
+    },
+    {
+      "_id": "spec_034",
+      "name": "Multimedia Specialist",
+      "alias": "STEM.Social_Sciences.Multimedia_Specialist",
+      "group": "Media, Journalism & Digital Humanities",
+      "level": "specialization",
+      "description": "Using digital tools to create interactive stories and educational content."
+    },
+    {
+      "_id": "spec_035",
+      "name": "Social Media Manager / Analyst",
+      "alias": "STEM.Social_Sciences.Social_Media_Manager_Analyst",
+      "group": "Media, Journalism & Digital Humanities",
+      "level": "specialization",
+      "description": "Managing the public image and digital presence of organizations or public figures."
+    },
+    {
+      "_id": "spec_036",
+      "name": "Digital Media Researcher",
+      "alias": "STEM.Social_Sciences.Digital_Media_Researcher",
+      "group": "Media, Journalism & Digital Humanities",
+      "level": "specialization",
+      "description": "Analyzing how digital platforms influence social behavior and political thought."
+    },
+    {
+      "_id": "spec_037",
+      "name": "Document Designer",
+      "alias": "STEM.Social_Sciences.Document_Designer",
+      "group": "Media, Journalism & Digital Humanities",
+      "level": "specialization",
+      "description": "Focusing on the layout and visual communication of information for public consumption."
+    },
+    // Specialized & Rare Humanitarian Careers Groups
+    {
+      "_id": "spec_038",
+      "name": "AI Ethics Officer",
+      "alias": "STEM.Social_Sciences.AI_Ethics_Officer",
+      "group": "Specialized & Rare Humanitarian Careers",
+      "level": "specialization",
+      "description": "Applying political and social science frameworks to the ethical development of artificial intelligence."
+    },
+    {
+      "_id": "spec_039",
+      "name": "Urban & Regional Planner",
+      "alias": "STEM.Social_Sciences.Urban_Regional_Planner",
+      "group": "Specialized & Rare Humanitarian Careers",
+      "level": "specialization",
+      "description": "Designing sustainable spaces by analyzing demographic and social data."
+    },
+    {
+      "_id": "spec_040",
+      "name": "Grant Writer / Development Officer",
+      "alias": "STEM.Social_Sciences.Grant_Writer_Development_Officer",
+      "group": "Specialized & Rare Humanitarian Careers",
+      "level": "specialization",
+      "description": "Researching and applying for funding for non-profits and cultural institutions."
+    },
+    {
+      "_id": "spec_041",
+      "name": "Archaeologist / Maritime Archaeologist",
+      "alias": "STEM.Social_Sciences.Archaeologist_Maritime_Archaeologist",
+      "group": "Specialized & Rare Humanitarian Careers",
+      "level": "specialization",
+      "description": "Excavating and studying physical remains of past human life."
+    },
+    {
+      "_id": "spec_042",
+      "name": "Event Manager (Public/Social)",
+      "alias": "STEM.Social_Sciences.Event_Manager_Public_Social",
+      "group": "Specialized & Rare Humanitarian Careers",
+      "level": "specialization",
+      "description": "Planning large-scale social or political gatherings and conferences."
+    },
+    {
+      "_id": "spec_043",
+      "name": "Corporate Social Responsibility (CSR) Manager",
+      "alias": "STEM.Social_Sciences.Corporate_Social_Responsibility_Manager",
+      "group": "Specialized & Rare Humanitarian Careers",
+      "level": "specialization",
+      "description": "Aligning corporate business goals with social and environmental ethics."
+    },
+    {
+      "_id": "spec_044",
+      "name": "Space Archaeologist",
+      "alias": "STEM.Social_Sciences.Space_Archaeologist",
+      "group": "Specialized & Rare Humanitarian Careers",
+      "level": "specialization",
+      "description": "Using satellite data to identify and protect heritage sites from space."
+    }
+  ]
+}

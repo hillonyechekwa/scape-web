@@ -1,0 +1,716 @@
+{
+  "children": [
+    {
+      "_id": "spec_001",
+      "name": "Public Accountant (CPA/CA)",
+      "alias": "STEM.Business.Public_Accountant",
+      "group": "Accounting & Auditing",
+      "level": "specialization",
+      "description": "Providing tax, auditing, and advisory services to individuals and corporations."
+    },
+    {
+      "_id": "spec_002",
+      "name": "Forensic Accountant",
+      "alias": "STEM.Business.Forensic_Accountant",
+      "group": "Accounting & Auditing",
+      "level": "specialization",
+      "description": "Investigating financial crimes such as fraud, embezzlement, and money laundering for law enforcement or legal firms."
+    },
+    {
+      "_id": "spec_003",
+      "name": "Cost & Management Accountant (CMA)",
+      "alias": "STEM.Business.Cost_Management_Accountant",
+      "group": "Accounting & Auditing",
+      "level": "specialization",
+      "description": "Analyzing internal costs and budgeting to improve company profitability."
+    },
+    {
+      "_id": "spec_004",
+      "name": "Environmental/Sustainability Accountant",
+      "alias": "STEM.Business.Environmental_Sustainability_Accountant",
+      "group": "Accounting & Auditing",
+      "level": "specialization",
+      "description": "Measuring a company's environmental impact and compliance with carbon credits and green regulations."
+    },
+    {
+      "_id": "spec_005",
+      "name": "Governmental Auditor",
+      "alias": "STEM.Business.Governmental_Auditor",
+      "group": "Accounting & Auditing",
+      "level": "specialization",
+      "description": "Examining public records to ensure tax revenue and government spending comply with laws."
+    },
+    {
+      "_id": "spec_006",
+      "name": "Movie Production Accountant",
+      "alias": "STEM.Business.Movie_Production_Accountant",
+      "group": "Accounting & Auditing",
+      "level": "specialization",
+      "description": "Managing specific budgets for pyrotechnics, CGI, and cast payroll within the film industry."
+    },
+    {
+      "_id": "spec_007",
+      "name": "Gaming/Casino Accountant",
+      "alias": "STEM.Business.Gaming_Casino_Accountant",
+      "group": "Accounting & Auditing",
+      "level": "specialization",
+      "description": "Analyzing customer spending patterns and ensuring compliance with gaming regulations."
+    },
+    {
+      "_id": "spec_008",
+      "name": "Chief Financial Officer (CFO)",
+      "alias": "STEM.Business.Chief_Financial_Officer",
+      "group": "Corporate Finance & Management",
+      "level": "specialization",
+      "description": "The top-ranked executive responsible for a company's overall financial strategy."
+    },
+    {
+      "_id": "spec_009",
+      "name": "Financial Controller (Comptroller)",
+      "alias": "STEM.Business.Financial_Controller",
+      "group": "Corporate Finance & Management",
+      "level": "specialization",
+      "description": "Overseeing day-to-day accounting operations and financial reporting."
+    },
+    {
+      "_id": "spec_010",
+      "name": "Treasury Analyst",
+      "alias": "STEM.Business.Treasury_Analyst",
+      "group": "Corporate Finance & Management",
+      "level": "specialization",
+      "description": "Managing a company's liquidity, investments, and risk regarding currency fluctuations."
+    },
+    {
+      "_id": "spec_011",
+      "name": "Budget Analyst",
+      "alias": "STEM.Business.Budget_Analyst",
+      "group": "Corporate Finance & Management",
+      "level": "specialization",
+      "description": "Helping public and private organizations plan their finances and monitor spending."
+    },
+    {
+      "_id": "spec_012",
+      "name": "Investor Relations Specialist",
+      "alias": "STEM.Business.Investor_Relations_Specialist",
+      "group": "Corporate Finance & Management",
+      "level": "specialization",
+      "description": "Communicating a company's financial performance and strategy to shareholders and the public."
+    },
+    {
+      "_id": "spec_013",
+      "name": "Human Resources Specialist/Manager",
+      "alias": "STEM.Business.Human_Resources_Specialist",
+      "group": "Corporate Finance & Management",
+      "level": "specialization",
+      "description": "Navigating global workforce complexities, compensation, and employee relations."
+    },
+    {
+      "_id": "spec_014",
+      "name": "Compliance Officer",
+      "alias": "STEM.Business.Compliance_Officer",
+      "group": "Corporate Finance & Management",
+      "level": "specialization",
+      "description": "Ensuring that an organization meets all legal and regulatory requirements in its operations."
+    },
+    {
+      "_id": "spec_015",
+      "name": "Investment Banker",
+      "alias": "STEM.Business.Investment_Banker",
+      "group": "Investment Banking & Capital Markets",
+      "level": "specialization",
+      "description": "Advising corporations on mergers, acquisitions (M&A), and issuing stock or debt."
+    },
+    {
+      "_id": "spec_016",
+      "name": "Securities/Commodities Trader",
+      "alias": "STEM.Business.Securities_Commodities_Trader",
+      "group": "Investment Banking & Capital Markets",
+      "level": "specialization",
+      "description": "Buying and selling stocks, bonds, or commodities using company assets."
+    },
+    {
+      "_id": "spec_017",
+      "name": "Portfolio Manager",
+      "alias": "STEM.Business.Portfolio_Manager",
+      "group": "Investment Banking & Capital Markets",
+      "level": "specialization",
+      "description": "Creating and managing the investment mix (stocks, bonds, SIPs) for individuals or institutions."
+    },
+    {
+      "_id": "spec_018",
+      "name": "Private Equity Associate",
+      "alias": "STEM.Business.Private_Equity_Associate",
+      "group": "Investment Banking & Capital Markets",
+      "level": "specialization",
+      "description": "Sourcing and evaluating investment opportunities in private companies."
+    },
+    {
+      "_id": "spec_019",
+      "name": "Hedge Fund Manager",
+      "alias": "STEM.Business.Hedge_Fund_Manager",
+      "group": "Investment Banking & Capital Markets",
+      "level": "specialization",
+      "description": "Managing private investment funds using advanced strategies to achieve high returns."
+    },
+    {
+      "_id": "spec_020",
+      "name": "Venture Capitalist",
+      "alias": "STEM.Business.Venture_Capitalist",
+      "group": "Investment Banking & Capital Markets",
+      "level": "specialization",
+      "description": "Investing in startups and small businesses with high growth potential."
+    },
+    {
+      "_id": "spec_021",
+      "name": "Equity Research Analyst",
+      "alias": "STEM.Business.Equity_Research_Analyst",
+      "group": "Investment Banking & Capital Markets",
+      "level": "specialization",
+      "description": "Providing detailed analysis and buy/sell recommendations on specific stocks."
+    },
+    {
+      "_id": "spec_022",
+      "name": "Commercial/Business Banker",
+      "alias": "STEM.Business.Commercial_Business_Banker",
+      "group": "Banking & Financial Services",
+      "level": "specialization",
+      "description": "Providing financial services, such as loans and credit lines, to businesses."
+    },
+    {
+      "_id": "spec_023",
+      "name": "Loan Officer",
+      "alias": "STEM.Business.Loan_Officer",
+      "group": "Banking & Financial Services",
+      "level": "specialization",
+      "description": "Evaluating and recommending the approval of loan applications for individuals or businesses."
+    },
+    {
+      "_id": "spec_024",
+      "name": "Mortgage Broker",
+      "alias": "STEM.Business.Mortgage_Broker",
+      "group": "Banking & Financial Services",
+      "level": "specialization",
+      "description": "Comparing lenders to find the best mortgage products for clients."
+    },
+    {
+      "_id": "spec_025",
+      "name": "Personal Financial Advisor/Planner",
+      "alias": "STEM.Business.Personal_Financial_Advisor",
+      "group": "Banking & Financial Services",
+      "level": "specialization",
+      "description": "Helping individuals manage their wealth, retirement, and estate planning."
+    },
+    {
+      "_id": "spec_026",
+      "name": "Credit Analyst",
+      "alias": "STEM.Business.Credit_Analyst",
+      "group": "Banking & Financial Services",
+      "level": "specialization",
+      "description": "Assessing the creditworthiness of potential borrowers to manage lending risk."
+    },
+    {
+      "_id": "spec_027",
+      "name": "Bank Probationary Officer (PO)",
+      "alias": "STEM.Business.Bank_Probationary_Officer",
+      "group": "Banking & Financial Services",
+      "level": "specialization",
+      "description": "A common entry-level role handling public relations and branch management in many regions."
+    },
+    {
+      "_id": "spec_028",
+      "name": "Wealth Management Associate",
+      "alias": "STEM.Business.Wealth_Management_Associate",
+      "group": "Banking & Financial Services",
+      "level": "specialization",
+      "description": "Providing bespoke investment and tax strategies for high-net-worth individuals."
+    },
+    {
+      "_id": "spec_029",
+      "name": "Actuary",
+      "alias": "STEM.Business.Actuary",
+      "group": "Actuarial Science & Risk Management",
+      "level": "specialization",
+      "description": "Using advanced mathematics and statistics to assess risk for insurance and pension funds."
+    },
+    {
+      "_id": "spec_030",
+      "name": "Insurance Underwriter",
+      "alias": "STEM.Business.Insurance_Underwriter",
+      "group": "Actuarial Science & Risk Management",
+      "level": "specialization",
+      "description": "Evaluating insurance applications and determining premiums and coverage limits."
+    },
+    {
+      "_id": "spec_031",
+      "name": "Financial Risk Manager (FRM)",
+      "alias": "STEM.Business.Financial_Risk_Manager",
+      "group": "Actuarial Science & Risk Management",
+      "level": "specialization",
+      "description": "Identifying and analyzing potential threats to an organization's assets and earning capacity."
+    },
+    {
+      "_id": "spec_032",
+      "name": "Claims Adjuster/Investigator",
+      "alias": "STEM.Business.Claims_Adjuster_Investigator",
+      "group": "Actuarial Science & Risk Management",
+      "level": "specialization",
+      "description": "Evaluating insurance claims to determine the extent of a company's liability."
+    },
+    {
+      "_id": "spec_033",
+      "name": "Quantitative Risk Management (QRM)",
+      "alias": "STEM.Business.Quantitative_Risk_Management",
+      "group": "Actuarial Science & Risk Management",
+      "level": "specialization",
+      "description": "Using mathematical models specifically for financial risk in trading and banking."
+    },
+    {
+      "_id": "spec_034",
+      "name": "Space Economy Analyst",
+      "alias": "STEM.Business.Space_Economy_Analyst",
+      "group": "Specialized & Emerging Commerce Paths",
+      "level": "specialization",
+      "description": "Calculating the ROI of asteroid mining or developing budgets for lunar colonies."
+    },
+    {
+      "_id": "spec_035",
+      "name": "Fintech Specialist/Analyst",
+      "alias": "STEM.Business.Fintech_Specialist_Analyst",
+      "group": "Specialized & Emerging Commerce Paths",
+      "level": "specialization",
+      "description": "Developing and managing technology-driven financial products like digital payments and blockchain."
+    },
+    {
+      "_id": "spec_036",
+      "name": "ESG/Ethical Investment Advisor",
+      "alias": "STEM.Business.ESG_Ethical_Investment_Advisor",
+      "group": "Specialized & Emerging Commerce Paths",
+      "level": "specialization",
+      "description": "Guiding clients toward investments that prioritize environmental and social governance."
+    },
+    {
+      "_id": "spec_037",
+      "name": "Token Economist (Tokenomics)",
+      "alias": "STEM.Business.Token_Economist",
+      "group": "Specialized & Emerging Commerce Paths",
+      "level": "specialization",
+      "description": "Designing the economic models and incentives for cryptocurrency and blockchain projects."
+    },
+    {
+      "_id": "spec_038",
+      "name": "Esports Business Manager",
+      "alias": "STEM.Business.Esports_Business_Manager",
+      "group": "Specialized & Emerging Commerce Paths",
+      "level": "specialization",
+      "description": "Managing the finances and sponsorships for professional competitive gaming teams."
+    },
+    {
+      "_id": "spec_039",
+      "name": "Fashion Industry Accountant",
+      "alias": "STEM.Business.Fashion_Industry_Accountant",
+      "group": "Specialized & Emerging Commerce Paths",
+      "level": "specialization",
+      "description": "Managing global supply chains and production costs for high-fashion brands."
+    },
+    {
+      "_id": "spec_040",
+      "name": "Financial Content Creator",
+      "alias": "STEM.Business.Financial_Content_Creator",
+      "group": "Specialized & Emerging Commerce Paths",
+      "level": "specialization",
+      "description": "Simplifying complex financial concepts via digital media for educational or marketing purposes."
+    },
+    {
+      "_id": "spec_041",
+      "name": "Economist",
+      "alias": "STEM.Business.Economist",
+      "group": "Global Trade, Economics & Strategy",
+      "level": "specialization",
+      "description": "Studying the production and distribution of resources to forecast market trends."
+    },
+    {
+      "_id": "spec_042",
+      "name": "International Trade Specialist",
+      "alias": "STEM.Business.International_Trade_Specialist",
+      "group": "Global Trade, Economics & Strategy",
+      "level": "specialization",
+      "description": "Navigating the regulations, tariffs, and logistics of global commerce."
+    },
+    {
+      "_id": "spec_043",
+      "name": "Management Consultant/Analyst",
+      "alias": "STEM.Business.Management_Consultant_Analyst",
+      "group": "Global Trade, Economics & Strategy",
+      "level": "specialization",
+      "description": "Diagnosing business problems and recommending structural changes to improve efficiency."
+    },
+    {
+      "_id": "spec_044",
+      "name": "Market Research Analyst",
+      "alias": "STEM.Business.Market_Research_Analyst",
+      "group": "Global Trade, Economics & Strategy",
+      "level": "specialization",
+      "description": "Studying consumer preferences to assess the potential sales of a product."
+    },
+    {
+      "_id": "spec_045",
+      "name": "Logistics/Supply Chain Manager",
+      "alias": "STEM.Business.Logistics_Supply_Chain_Manager",
+      "group": "Global Trade, Economics & Strategy",
+      "level": "specialization",
+      "description": "Coordinating the movement of goods from suppliers to customers globally."
+    },
+    {
+      "_id": "spec_046",
+      "name": "Economic Analyst",
+      "alias": "STEM.Business.Economic_Analyst",
+      "group": "Global Trade, Economics & Strategy",
+      "level": "specialization",
+      "description": "Researching indicators like inflation and unemployment to inform public policy."
+    },
+    {
+      "_id": "spec_047",
+      "name": "Anti-Money Laundering (AML) Adjudicator",
+      "alias": "STEM.Business.Anti_Money_Laundering_Adjudicator",
+      "group": "Global Trade, Economics & Strategy",
+      "level": "specialization",
+      "description": "Monitoring transactions for suspicious activity within global banks."
+    },
+    {
+      "_id": "spec_048",
+      "name": "Quantitative Analyst (Quant)",
+      "alias": "STEM.Business.Quantitative_Analyst",
+      "group": "Quantitative & Technical Business Roles",
+      "level": "specialization",
+      "description": "Using mathematical models to price derivatives and manage trading risks."
+    },
+    {
+      "_id": "spec_049",
+      "name": "Business Data Scientist",
+      "alias": "STEM.Business.Business_Data_Scientist",
+      "group": "Quantitative & Technical Business Roles",
+      "level": "specialization",
+      "description": "Using machine learning to interpret large datasets for business intelligence."
+    },
+    {
+      "_id": "spec_050",
+      "name": "Operations Research Analyst",
+      "alias": "STEM.Business.Operations_Research_Analyst",
+      "group": "Quantitative & Technical Business Roles",
+      "level": "specialization",
+      "description": "Applying mathematical optimization to solve complex business logistics."
+    },
+    {
+      "_id": "spec_051",
+      "name": "Mathematical Optimization Specialist",
+      "alias": "STEM.Business.Mathematical_Optimization_Specialist",
+      "group": "Quantitative & Technical Business Roles",
+      "level": "specialization",
+      "description": "Quantifying complex management problems to find best-case solutions."
+    },
+    {
+      "_id": "spec_052",
+      "name": "Financial Software Developer",
+      "alias": "STEM.Business.Financial_Software_Developer",
+      "group": "Quantitative & Technical Business Roles",
+      "level": "specialization",
+      "description": "Designing the software and algorithms used by major banks and trading firms."
+    },
+    {
+      "_id": "spec_053",
+      "name": "Government Economist",
+      "alias": "STEM.Business.Government_Economist",
+      "group": "Macroeconomics & Public Policy",
+      "level": "specialization",
+      "description": "Analyzing national data to advise on fiscal policy, taxation, and labor laws."
+    },
+    {
+      "_id": "spec_054",
+      "name": "Central Bank Economist / Policy Advisor",
+      "alias": "STEM.Business.Central_Bank_Economist",
+      "group": "Macroeconomics & Public Policy",
+      "level": "specialization",
+      "description": "Researching monetary policy and interest rates at institutions like the Federal Reserve or ECB."
+    },
+    {
+      "_id": "spec_055",
+      "name": "Tax Economist",
+      "alias": "STEM.Business.Tax_Economist",
+      "group": "Macroeconomics & Public Policy",
+      "level": "specialization",
+      "description": "Specializing in the impact of tax laws on consumer behavior and corporate investment."
+    },
+    {
+      "_id": "spec_056",
+      "name": "Labor Market Economist",
+      "alias": "STEM.Business.Labor_Market_Economist",
+      "group": "Macroeconomics & Public Policy",
+      "level": "specialization",
+      "description": "Analyzing employment trends, wage structures, and the effects of minimum wage laws."
+    },
+    {
+      "_id": "spec_057",
+      "name": "Development Economist",
+      "alias": "STEM.Business.Development_Economist",
+      "group": "Macroeconomics & Public Policy",
+      "level": "specialization",
+      "description": "Working on poverty reduction and economic growth strategies for emerging nations."
+    },
+    {
+      "_id": "spec_058",
+      "name": "Public Affairs Specialist",
+      "alias": "STEM.Business.Public_Affairs_Specialist",
+      "group": "Macroeconomics & Public Policy",
+      "level": "specialization",
+      "description": "Bridging the gap between economic research and legislative communication."
+    },
+    {
+      "_id": "spec_059",
+      "name": "Economic Forecaster",
+      "alias": "STEM.Business.Economic_Forecaster",
+      "group": "Macroeconomics & Public Policy",
+      "level": "specialization",
+      "description": "Using econometric models to predict future trends in GDP, inflation, and unemployment."
+    },
+    {
+      "_id": "spec_060",
+      "name": "Pricing Strategist",
+      "alias": "STEM.Business.Pricing_Strategist",
+      "group": "Microeconomics & Industrial Organization",
+      "level": "specialization",
+      "description": "Using microeconomic models to determine optimal price points for products and services."
+    },
+    {
+      "_id": "spec_061",
+      "name": "Antitrust / Competition Economist",
+      "alias": "STEM.Business.Antitrust_Competition_Economist",
+      "group": "Microeconomics & Industrial Organization",
+      "level": "specialization",
+      "description": "Analyzing market power and advising on mergers and acquisitions to prevent monopolies."
+    },
+    {
+      "_id": "spec_062",
+      "name": "Health Economist",
+      "alias": "STEM.Business.Health_Economist",
+      "group": "Microeconomics & Industrial Organization",
+      "level": "specialization",
+      "description": "Studying the efficiency and equity of healthcare systems and pharmaceutical pricing."
+    },
+    {
+      "_id": "spec_063",
+      "name": "Industrial Economist",
+      "alias": "STEM.Business.Industrial_Economist",
+      "group": "Microeconomics & Industrial Organization",
+      "level": "specialization",
+      "description": "Focusing on the interaction between firms within an industry and the impact of regulation."
+    },
+    {
+      "_id": "spec_064",
+      "name": "Behavioral Economist",
+      "alias": "STEM.Business.Behavioral_Economist",
+      "group": "Microeconomics & Industrial Organization",
+      "level": "specialization",
+      "description": "Applying psychological insights to economic models to understand irrational human decision-making."
+    },
+    {
+      "_id": "spec_065",
+      "name": "Game Theorist",
+      "alias": "STEM.Business.Game_Theorist",
+      "group": "Microeconomics & Industrial Organization",
+      "level": "specialization",
+      "description": "Modeling strategic interactions between competing agents in business or politics."
+    },
+    {
+      "_id": "spec_066",
+      "name": "Foreign Service Economic Officer",
+      "alias": "STEM.Business.Foreign_Service_Economic_Officer",
+      "group": "International Economics & Trade",
+      "level": "specialization",
+      "description": "Representing a nation's economic interests at embassies or consulates abroad."
+    },
+    {
+      "_id": "spec_067",
+      "name": "Trade Compliance Specialist",
+      "alias": "STEM.Business.Trade_Compliance_Specialist",
+      "group": "International Economics & Trade",
+      "level": "specialization",
+      "description": "Ensuring corporate activities adhere to international trade laws and sanctions."
+    },
+    {
+      "_id": "spec_068",
+      "name": "Customs & Border Economist",
+      "alias": "STEM.Business.Customs_Border_Economist",
+      "group": "International Economics & Trade",
+      "level": "specialization",
+      "description": "Analyzing the economic impact of cross-border trade flows and port activities."
+    },
+    {
+      "_id": "spec_069",
+      "name": "International Finance Analyst",
+      "alias": "STEM.Business.International_Finance_Analyst",
+      "group": "International Economics & Trade",
+      "level": "specialization",
+      "description": "Specializing in foreign exchange (FX) markets and international capital flows."
+    },
+    {
+      "_id": "spec_070",
+      "name": "Econometrician",
+      "alias": "STEM.Business.Econometrician",
+      "group": "Quantitative Methods & Data Science",
+      "level": "specialization",
+      "description": "Developing and applying statistical methods to test economic theories and forecast trends."
+    },
+    {
+      "_id": "spec_071",
+      "name": "Data Scientist (Economics Focus)",
+      "alias": "STEM.Business.Data_Scientist_Economics",
+      "group": "Quantitative Methods & Data Science",
+      "level": "specialization",
+      "description": "Using machine learning and big data to solve complex business or social problems."
+    },
+    {
+      "_id": "spec_072",
+      "name": "Survey Statistician",
+      "alias": "STEM.Business.Survey_Statistician",
+      "group": "Quantitative Methods & Data Science",
+      "level": "specialization",
+      "description": "Designing and analyzing large-scale surveys, such as the census or labor force studies."
+    },
+    {
+      "_id": "spec_073",
+      "name": "Valuation Analyst",
+      "alias": "STEM.Business.Valuation_Analyst",
+      "group": "Quantitative Methods & Data Science",
+      "level": "specialization",
+      "description": "Determining the economic value of assets, companies, or intellectual property."
+    },
+    {
+      "_id": "spec_074",
+      "name": "Environmental Economist",
+      "alias": "STEM.Business.Environmental_Economist",
+      "group": "Environmental, Energy & Urban Economics",
+      "level": "specialization",
+      "description": "Designing policies for carbon credits, pollution control, and renewable energy adoption."
+    },
+    {
+      "_id": "spec_075",
+      "name": "Energy Policy Analyst",
+      "alias": "STEM.Business.Energy_Policy_Analyst",
+      "group": "Environmental, Energy & Urban Economics",
+      "level": "specialization",
+      "description": "Modeling the supply and demand for oil, gas, and electricity."
+    },
+    {
+      "_id": "spec_076",
+      "name": "Urban / Regional Planner",
+      "alias": "STEM.Business.Urban_Regional_Planner",
+      "group": "Environmental, Energy & Urban Economics",
+      "level": "specialization",
+      "description": "Applying economic principles to city development, housing, and infrastructure."
+    },
+    {
+      "_id": "spec_077",
+      "name": "Agricultural Economist",
+      "alias": "STEM.Business.Agricultural_Economist",
+      "group": "Environmental, Energy & Urban Economics",
+      "level": "specialization",
+      "description": "Analyzing food production, land use, and global commodity markets."
+    },
+    {
+      "_id": "spec_078",
+      "name": "Transport Economist",
+      "alias": "STEM.Business.Transport_Economist",
+      "group": "Environmental, Energy & Urban Economics",
+      "level": "specialization",
+      "description": "Focusing on the efficiency of public transit, logistics, and shipping networks."
+    },
+    {
+      "_id": "spec_079",
+      "name": "Resource Economist",
+      "alias": "STEM.Business.Resource_Economist",
+      "group": "Environmental, Energy & Urban Economics",
+      "level": "specialization",
+      "description": "Managing the extraction and conservation of non-renewable resources like minerals or timber."
+    },
+    {
+      "_id": "spec_080",
+      "name": "Forensic Economist",
+      "alias": "STEM.Business.Forensic_Economist",
+      "group": "Specialized & Emerging Fields",
+      "level": "specialization",
+      "description": "Calculating economic damages (lost wages/profits) for use in legal proceedings."
+    },
+    {
+      "_id": "spec_081",
+      "name": "Intelligence Analyst",
+      "alias": "STEM.Business.Intelligence_Analyst",
+      "group": "Specialized & Emerging Fields",
+      "level": "specialization",
+      "description": "Using economic data to identify national security threats and financial crimes."
+    },
+    {
+      "_id": "spec_082",
+      "name": "Economic Consultant",
+      "alias": "STEM.Business.Economic_Consultant",
+      "group": "Specialized & Emerging Fields",
+      "level": "specialization",
+      "description": "Providing expert testimony or advice to law firms and corporations on market trends."
+    },
+    {
+      "_id": "spec_083",
+      "name": "Digital Marketplace Designer",
+      "alias": "STEM.Business.Digital_Marketplace_Designer",
+      "group": "Specialized & Emerging Fields",
+      "level": "specialization",
+      "description": "Creating the auction mechanisms and rules for online platforms (e.g., eBay, Uber)."
+    },
+    {
+      "_id": "spec_084",
+      "name": "Political Affairs Officer",
+      "alias": "STEM.Business.Political_Affairs_Officer",
+      "group": "Specialized & Emerging Fields",
+      "level": "specialization",
+      "description": "Analyzing the intersection of global economic trends and political stability for international organizations."
+    },
+    {
+      "_id": "spec_085",
+      "name": "Information Architect (Economic Systems)",
+      "alias": "STEM.Business.Information_Architect_Economic_Systems",
+      "group": "Specialized & Emerging Fields",
+      "level": "specialization",
+      "description": "Organizing content and data flow to meet organizational economic strategy."
+    },
+    {
+      "_id": "spec_086",
+      "name": "University Professor",
+      "alias": "STEM.Business.University_Professor",
+      "group": "Academia, Research & Consulting",
+      "level": "specialization",
+      "description": "Teaching and conducting peer-reviewed research in specialized sub-fields."
+    },
+    {
+      "_id": "spec_087",
+      "name": "Think Tank Researcher",
+      "alias": "STEM.Business.Think_Tank_Researcher",
+      "group": "Academia, Research & Consulting",
+      "level": "specialization",
+      "description": "Developing evidence-based policy recommendations for non-profits or NGOs."
+    },
+    {
+      "_id": "spec_088",
+      "name": "Research Assistant / Analyst",
+      "alias": "STEM.Business.Research_Assistant_Analyst",
+      "group": "Academia, Research & Consulting",
+      "level": "specialization",
+      "description": "Supporting senior economists in data cleaning, modeling, and report writing."
+    },
+    {
+      "_id": "spec_089",
+      "name": "Science Writer / Economic Journalist",
+      "alias": "STEM.Business.Science_Writer_Economic_Journalist",
+      "group": "Academia, Research & Consulting",
+      "level": "specialization",
+      "description": "Communicating complex economic concepts to a general audience."
+    }
+  ]
+}

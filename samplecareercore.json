@@ -1,0 +1,75 @@
+//? strengths from psychometric tests
+ {
+          "_id": "field_003",
+          "name": "Data & Analytics",
+          "alias": "STEM.Data_and_Analytics",
+          "level": "field",
+          "description": "Extracting insights from data to drive decision-making",
+          "associatedTraits": [
+            {
+              "trait": "Analytical Thinking",
+              "weight": 10
+            },
+            {
+              "trait": "Pattern Recognition",
+              "weight": 9
+            },
+            {
+              "trait": "Statistical Reasoning",
+              "weight": 9 
+            },
+            {
+              "trait": "Communication",
+              "weight": 7
+            }
+          ],
+          "relevantSubjects": [
+            "Mathematics",
+            "Computer Science",
+            "Further Mathematics"
+          ],
+          "learningPathCriteria": {
+            "difficulty": 7,
+            "requiredModules": [
+              "Statistics Fundamentals",
+              "Data Visualization",
+              "Programming Basics"
+            ]
+          },
+          "children": [
+            {
+              "_id": "spec_006",
+              "name": "Data Science",
+              "level": "specialization",
+              "description": "Using algorithms and machine learning to analyze complex data",
+              "associatedTraits": [
+                {
+                  "trait": "Analytical Thinking",
+                  "weight": 10
+                },
+                {
+                  "trait": "Programming Aptitude",
+                  "weight": 9
+                },
+                {
+                  "trait": "Statistical Reasoning",
+                  "weight": 10
+                }
+              ],
+              "relevantSubjects": [
+                "Mathematics",
+                "Computer Science",
+                "Statistics"
+              ],
+              "learningPathCriteria": {
+                "difficulty": 8,
+                "requiredModules": [
+                  "Machine Learning Intro",
+                  "Python Programming",
+                  "Probability Theory"
+                ]
+              },
+              "minimumScoreThreshold": 75
+            }
+          ]
+        }
